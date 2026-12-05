@@ -1821,16 +1821,16 @@
             "url": "https://themes.cubiclauncher.org/src/Mel_Roses/Nexus0 Darck/V1/bg.e1162de1.png"
           },
           {
-            "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Mel_Roses/Nexus0 Darck/V1/preview.955988f0.png"
-          },
-          {
             "name": "fonts/go3v2.ttf",
             "url": "https://themes.cubiclauncher.org/src/Mel_Roses/Nexus0 Darck/V1/fonts/go3v2.8bb0d23e.ttf"
           },
           {
             "name": "icons/preview.png",
             "url": "https://themes.cubiclauncher.org/src/Mel_Roses/Nexus0 Darck/V1/icons/preview.76658a5a.png"
+          },
+          {
+            "name": "preview.png",
+            "url": "https://themes.cubiclauncher.org/src/Mel_Roses/Nexus0 Darck/V1/preview.955988f0.png"
           }
         ],
         "injectsCss": false
@@ -1871,16 +1871,16 @@
             "url": "https://themes.cubiclauncher.org/src/Mel_Roses/Nexus0 Light/V1/bg.a5892762.png"
           },
           {
-            "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Mel_Roses/Nexus0 Light/V1/preview.c7b6c2d9.png"
-          },
-          {
             "name": "fonts/go3v2.ttf",
             "url": "https://themes.cubiclauncher.org/src/Mel_Roses/Nexus0 Light/V1/fonts/go3v2.8bb0d23e.ttf"
           },
           {
             "name": "icons/preview.png",
             "url": "https://themes.cubiclauncher.org/src/Mel_Roses/Nexus0 Light/V1/icons/preview.76658a5a.png"
+          },
+          {
+            "name": "preview.png",
+            "url": "https://themes.cubiclauncher.org/src/Mel_Roses/Nexus0 Light/V1/preview.c7b6c2d9.png"
           }
         ],
         "injectsCss": false
@@ -3714,6 +3714,52 @@
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Unr4n/Dark Theme/V1/preview.e05db763.png",
     "date": "2026-07-24T02:34:20-04:00"
+  },
+  {
+    "id": "ytzcapibara-itsukinakano",
+    "slug": "ytzcapibara-itsukinakano",
+    "name": "Itsuki Nakano",
+    "author": "YTZCapibara",
+    "tags": [],
+    "dirPath": "src/YTZCapibara/ItsukiNakano",
+    "description": "Tema oscuro inspirado en Itsuki Nakano (Gotoubun no Hanayome) con paleta rojo coral, vino profundo y fondo personalizado.\n",
+    "verified": false,
+    "versions": [
+      {
+        "version": "V1",
+        "previewUrl": "https://themes.cubiclauncher.org/src/YTZCapibara/ItsukiNakano/V1/preview.17c47c21.png",
+        "showcaseUrl": "https://themes.cubiclauncher.org/src/YTZCapibara/ItsukiNakano/V1/Showcase.2814917b.png",
+        "dirPath": "src/YTZCapibara/ItsukiNakano/V1",
+        "date": "2026-12-05T09:50:50-05:00",
+        "changelog": null,
+        "files": [
+          {
+            "name": "Definition.toml",
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/YTZCapibara/ItsukiNakano/V1/Definition.toml"
+          },
+          {
+            "name": "Meta.toml",
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/YTZCapibara/ItsukiNakano/V1/Meta.toml"
+          },
+          {
+            "name": "Showcase.png",
+            "url": "https://themes.cubiclauncher.org/src/YTZCapibara/ItsukiNakano/V1/Showcase.2814917b.png"
+          },
+          {
+            "name": "bg.webp",
+            "url": "https://themes.cubiclauncher.org/src/YTZCapibara/ItsukiNakano/V1/bg.a8a5b175.webp"
+          },
+          {
+            "name": "preview.png",
+            "url": "https://themes.cubiclauncher.org/src/YTZCapibara/ItsukiNakano/V1/preview.17c47c21.png"
+          }
+        ],
+        "injectsCss": false
+      }
+    ],
+    "latestVersion": "V1",
+    "previewUrl": "https://themes.cubiclauncher.org/src/YTZCapibara/ItsukiNakano/V1/preview.17c47c21.png",
+    "date": "2026-12-05T09:50:50-05:00"
   },
   {
     "id": "holman-arctic-glass",
