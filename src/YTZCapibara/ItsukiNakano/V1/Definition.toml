@@ -1,0 +1,34 @@
+[colors]
+accent = "#E85D68"
+accent-rgb = "232, 93, 104"
+accent-hover = "#F27983"
+accent-text = "#16090B"
+surface-rgb = "255, 255, 255"
+bg-main = "#120A0C"
+bg-sidebar = "#180D10"
+bg-card = "#1F1114"
+bg-input = "#0D0708"
+bg-item-active = "#2B161B"
+bg-overlay = "rgba(13, 7, 8, 0.74)"
+border-color = "rgba(232, 93, 104, 0.22)"
+
+[text]
+primary = "#F8ECEE"
+secondary = "#D4B8BD"
+muted = "#96787E"
+
+[borders]
+radius = "12px"
+radius-sm = "6px"
+radius-lg = "18px"
+
+[background]
+reference_path = "bg.webp"
+image_blur = 4.0
+image_opacity = 0.36
+mode = "cover"
+position = "center"
+brightness = 0.48
+
+[others]
+color-scheme = "dark"
