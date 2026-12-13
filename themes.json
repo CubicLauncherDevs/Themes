@@ -4646,6 +4646,52 @@
     "date": "2026-07-25T21:41:57-06:00"
   },
   {
+    "id": "skypegg-frostline",
+    "slug": "skypegg-frostline",
+    "name": "Frostline",
+    "author": "skypegg",
+    "tags": [],
+    "dirPath": "src/skypegg/Frostline",
+    "description": "# Frostline\n\nPaneles de color índigo, mandos azul cristal y detalles en lavanda iluminados por la luz de la luna.",
+    "verified": false,
+    "versions": [
+      {
+        "version": "V1",
+        "previewUrl": "https://themes.cubiclauncher.org/src/skypegg/Frostline/V1/preview.80efbed2.png",
+        "showcaseUrl": null,
+        "dirPath": "src/skypegg/Frostline/V1",
+        "date": "2026-12-13T18:20:25Z",
+        "changelog": null,
+        "files": [
+          {
+            "name": "Definition.toml",
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/skypegg/Frostline/V1/Definition.toml"
+          },
+          {
+            "name": "Inject.css",
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/skypegg/Frostline/V1/Inject.css"
+          },
+          {
+            "name": "Meta.toml",
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/skypegg/Frostline/V1/Meta.toml"
+          },
+          {
+            "name": "bg.webp",
+            "url": "https://themes.cubiclauncher.org/src/skypegg/Frostline/V1/bg.6a2d2be0.webp"
+          },
+          {
+            "name": "preview.png",
+            "url": "https://themes.cubiclauncher.org/src/skypegg/Frostline/V1/preview.80efbed2.png"
+          }
+        ],
+        "injectsCss": true
+      }
+    ],
+    "latestVersion": "V1",
+    "previewUrl": "https://themes.cubiclauncher.org/src/skypegg/Frostline/V1/preview.80efbed2.png",
+    "date": "2026-12-13T18:20:25Z"
+  },
+  {
     "id": "skypegg-marginalia",
     "slug": "skypegg-marginalia",
     "name": "Marginalia",
