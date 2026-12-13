@@ -1,0 +1,4 @@
+:root body :is(.model-selector, .upload-cta, .notification-toast) {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}
