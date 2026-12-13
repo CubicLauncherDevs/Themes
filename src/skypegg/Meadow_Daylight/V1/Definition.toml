@@ -1,0 +1,61 @@
+[colors]
+accent = "#186DA8"
+accent-rgb = "24, 109, 168"
+surface-rgb = "0, 0, 0"
+accent-hover = "#145986"
+accent-text = "#FFFFFF"
+bg-main = "#EFF7FC"
+bg-sidebar = "#E2F1F9"
+bg-card = "#FFFCFF"
+bg-input = "#F1EFF6"
+bg-item-active = "#F7DEEC"
+bg-overlay = "rgba(48, 47, 70, 0.38)"
+border-color = "#BBCADB"
+
+[text]
+primary = "#272539"
+secondary = "#41415B"
+muted = "#555571"
+tertiary = "#555571"
+
+[tokens]
+"--color-scheme" = "light"
+"--bg-image-filter" = "none"
+"--header-backdrop-filter" = "none"
+"--toast-blur" = "0px"
+"--bg-sidebar-gradient" = "none"
+"--bg-card-gradient" = "none"
+"--accent-primary" = "var(--accent)"
+"--border-hover" = "#71728D"
+"--glow-accent" = "none"
+
+[inject]
+path = "Inject.css"
+enabled = true
+layer = "unlayered"
+
+[borders]
+radius = "10px"
+radius-sm = "6px"
+radius-lg = "14px"
+
+[shadows]
+shadow-sm = "none"
+shadow-md = "none"
+shadow-lg = "none"
+
+[background]
+reference_path = "Meadow.webp"
+image_blur = 0.0
+image_opacity = 0.40
+mode = "cover"
+position = "center"
+brightness = 1.0
+
+[backdrop]
+dropdown = 0.0
+float = 0.0
+modal = 0.0
+overlay = 0.0
+panel = 0.0
+viewer = 0.0
