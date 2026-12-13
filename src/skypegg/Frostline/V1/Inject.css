@@ -1,0 +1,12 @@
+:root body :is(.model-selector, .upload-cta, .notification-toast) {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}
+
+[data-part="sidebar"] {
+    border-right: 1px solid rgba(131, 234, 255, 0.28);
+}
+
+:root body .notification-toast {
+    border-inline-start: 3px solid var(--accent);
+}
