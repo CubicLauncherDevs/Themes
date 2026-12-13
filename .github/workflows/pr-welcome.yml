@@ -65,6 +65,10 @@ jobs:
             } >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Write PR number
+        if: always()
+        run: printf '%s' '${{ github.event.pull_request.number }}' > pr-number.txt
+
       - name: Upload validation result
         if: always()
         uses: actions/upload-artifact@v4
@@ -73,5 +77,6 @@ jobs:
           path: |
             validation-result.txt
             validation-message.md
+            pr-number.txt
           if-no-files-found: ignore
           retention-days: 1

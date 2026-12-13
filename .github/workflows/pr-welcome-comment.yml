@@ -18,7 +18,7 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    if: github.event.workflow_run.event == 'pull_request'
+    if: github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion != 'cancelled'
     steps:
       - name: Download validation result
         uses: actions/download-artifact@v4
@@ -61,9 +61,16 @@ jobs:
             } >> "$GITHUB_OUTPUT"
           fi
 
-          # El número de PR se resuelve desde la API con el run id, nunca desde
-          # contenido del PR, para evitar inyección de comentarios a otro PR.
-          pr=$(gh api "repos/$REPO/actions/runs/$RUN_ID" --jq '.pull_requests[0].number // empty')
+          # El número de PR se resuelve primero desde el artefacto subido por el
+          # workflow de validación (contexto confiable, funciona con forks).
+          # Si no está, se consulta la API con el run id.
+          pr=''
+          if [ -f .validation/pr-number.txt ]; then
+            pr=$(cat .validation/pr-number.txt)
+          fi
+          if [ -z "$pr" ]; then
+            pr=$(gh api "repos/$REPO/actions/runs/$RUN_ID" --jq '.pull_requests[0].number // empty')
+          fi
           if [ -z "$pr" ]; then
             echo "No se pudo resolver el PR del run $RUN_ID" >&2
             exit 1
@@ -72,6 +79,7 @@ jobs:
 
       - name: Add Theme Pending label
         if: steps.data.outputs.valid == 'true'
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
           PR: ${{ steps.data.outputs.pr }}
@@ -80,6 +88,7 @@ jobs:
 
       - name: Add Theme Needs Fix label
         if: steps.data.outputs.valid == 'false'
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
           PR: ${{ steps.data.outputs.pr }}
@@ -87,6 +96,7 @@ jobs:
         run: gh pr edit "$PR" --repo "$REPO" --add-label "Theme Needs Fix" --remove-label "Theme Pending"
 
       - name: Comment welcome message
+        if: always() && steps.data.outputs.pr != ''
         env:
           GH_TOKEN: ${{ github.token }}
           PR: ${{ steps.data.outputs.pr }}
