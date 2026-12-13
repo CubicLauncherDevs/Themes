@@ -1,0 +1,61 @@
+[colors]
+accent = "#A63554"
+accent-rgb = "166, 53, 84"
+surface-rgb = "0, 0, 0"
+accent-hover = "#832842"
+accent-text = "#FFFFFF"
+bg-main = "#FFF3DE"
+bg-sidebar = "#FDE2DF"
+bg-card = "#FFFAF5"
+bg-input = "#F9EDE9"
+bg-item-active = "#F8B9BF"
+bg-overlay = "rgba(48, 47, 70, 0.38)"
+border-color = "#D9BBBC"
+
+[text]
+primary = "#34273F"
+secondary = "#514260"
+muted = "#65536B"
+tertiary = "#65536B"
+
+[tokens]
+"--color-scheme" = "light"
+"--bg-image-filter" = "none"
+"--header-backdrop-filter" = "none"
+"--toast-blur" = "0px"
+"--bg-sidebar-gradient" = "none"
+"--bg-card-gradient" = "none"
+"--accent-primary" = "var(--accent)"
+"--border-hover" = "#99677A"
+"--glow-accent" = "none"
+
+[inject]
+path = "Inject.css"
+enabled = true
+layer = "unlayered"
+
+[borders]
+radius = "10px"
+radius-sm = "6px"
+radius-lg = "14px"
+
+[shadows]
+shadow-sm = "none"
+shadow-md = "none"
+shadow-lg = "none"
+
+[background]
+reference_path = "Ribbon.webp"
+image_blur = 0.0
+image_opacity = 0.46
+mode = "cover"
+position = "center"
+brightness = 1.0
+
+[backdrop]
+dropdown = 0.0
+float = 0.0
+modal = 0.0
+overlay = 0.0
+panel = 0.0
+viewer = 0.0
