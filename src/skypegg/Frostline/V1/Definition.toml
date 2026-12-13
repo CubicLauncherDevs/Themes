@@ -1,0 +1,63 @@
+[colors]
+accent = "#83EAFF"
+accent-rgb = "131, 234, 255"
+surface-rgb = "255, 255, 255"
+accent-hover = "#C3CAFF"
+accent-text = "#0B1531"
+bg-main = "#0C132C"
+bg-sidebar = "#101A38"
+bg-card = "#18264C"
+bg-input = "#0D1734"
+bg-item-active = "#293D72"
+bg-overlay = "rgba(6, 11, 34, 0.76)"
+border-color = "rgba(152, 191, 255, 0.26)"
+
+[text]
+primary = "#F1F4FF"
+secondary = "#D3DFFF"
+muted = "#ADBBE4"
+tertiary = "#ADBBE4"
+
+[tokens]
+"--color-scheme" = "dark"
+"--bg-image-filter" = "none"
+"--header-backdrop-filter" = "none"
+"--toast-blur" = "0px"
+"--bg-sidebar-gradient" = "linear-gradient(165deg, #1d2953, #101a38 48%, #0b142d)"
+"--bg-card-gradient" = "none"
+"--accent-primary" = "var(--accent)"
+"--border-hover" = "#8AA6F7"
+"--border-focus" = "var(--accent)"
+"--glow-accent" = "none"
+"--toast-radius" = "6px"
+
+[borders]
+radius = "5px"
+radius-sm = "3px"
+radius-lg = "8px"
+
+[shadows]
+shadow-sm = "none"
+shadow-md = "none"
+shadow-lg = "none"
+
+[background]
+reference_path = "Moonrise.webp"
+image_blur = 0.0
+image_opacity = 0.36
+mode = "cover"
+position = "center"
+brightness = 1.0
+
+[inject]
+path = "Inject.css"
+enabled = true
+layer = "unlayered"
+
+[backdrop]
+dropdown = 0.0
+float = 0.0
+modal = 0.0
+overlay = 0.0
+panel = 0.0
+viewer = 0.0
