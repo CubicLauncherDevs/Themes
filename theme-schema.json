@@ -30,7 +30,7 @@
     },
     "bg_image": {
       "type": "string",
-      "description": "Nombre del archivo de imagen de fondo en la misma carpeta (ej: bg.jpg, bg.gif). Máximo 25 MB. Formatos válidos: PNG, JPG, GIF, WEBP."
+      "description": "Nombre del archivo de imagen de fondo en la misma carpeta (ej: bg.jpg, bg.webp). Máximo 25 MB. Formatos válidos: PNG, JPG, JPEG, GIF, WEBP."
     },
     "bg_image_blur": {
       "type": "string",

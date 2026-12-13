@@ -1,29 +1,26 @@
 name: PR Welcome
 
 on:
-  pull_request_target:
-    types: [opened, reopened]
+  pull_request:
+    types: [opened, reopened, synchronize]
     paths:
       - 'src/**'
 
 permissions:
   contents: read
-  pull-requests: write
 
 concurrency:
-  group: ${{ github.event_name == 'pull_request_target' && format('pr-welcome-{0}', github.event.pull_request.number) || 'pr-welcome' }}
+  group: pr-welcome-${{ github.event.pull_request.number }}
   cancel-in-progress: true
 
 jobs:
-  validate-and-welcome:
+  validate:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout PR
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
           fetch-depth: 0
-          allow-unsafe-pr-checkout: true
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -68,35 +65,13 @@ jobs:
             } >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Add Theme Pending label
-        if: steps.result.outputs.valid == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh pr edit ${{ github.event.pull_request.number }} \
-             --repo ${{ github.repository }} \
-             --add-label "Theme Pending" \
-             --remove-label "Theme Needs Fix"
-
-      - name: Add Theme Needs Fix label
-        if: steps.result.outputs.valid == 'false'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh pr edit ${{ github.event.pull_request.number }} \
-             --repo ${{ github.repository }} \
-             --add-label "Theme Needs Fix" \
-             --remove-label "Theme Pending"
-
-      - name: Comment welcome message
+      - name: Upload validation result
         if: always()
-        uses: actions/github-script@v7
+        uses: actions/upload-artifact@v4
         with:
-          script: |
-            const body = ${{ toJSON(steps.result.outputs.message) }};
-            github.rest.issues.createComment({
-              issue_number: context.issue.number,
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              body: body
-            });
+          name: validation-result
+          path: |
+            validation-result.txt
+            validation-message.md
+          if-no-files-found: ignore
+          retention-days: 1

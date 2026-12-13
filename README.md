@@ -30,7 +30,7 @@ Cada tema vive bajo `src/Author/Theme/` con subcarpetas versionadas (`V1`, `V2`,
 1. Creá `src/TuAutor/TuTema/theme.md` con la descripción.
 2. Creá `src/TuAutor/TuTema/V1/`.
 3. Agregá `Meta.toml` y `Definition.toml` (formato TOML de CubicLauncher).
-4. Agregá `bg.png` (o `.jpg`, `.gif`, `.webp`) como imagen de fondo. Si el tema usa `extends`, podés omitirla.
+4. Agregá `bg.png` (o `.jpg`, `.jpeg`, `.gif`, `.webp`) como imagen de fondo. Si el tema usa `extends`, podés omitirla.
 5. Opcional: agregá `Showcase.png`, fuentes, `changelog.md`, etc.
 6. Hacé commit y push a `master`.
 

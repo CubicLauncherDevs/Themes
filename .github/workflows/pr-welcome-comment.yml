@@ -1,0 +1,95 @@
+name: PR Welcome Comment
+
+# `pull_request` (sin permisos de escritura) no puede comentar ni etiquetar PRs
+# que vienen de forks. `workflow_run` corre en el contexto de la rama base con
+# un token con permisos, así que la publicación va acá. El código del PR nunca
+# se ejecuta en este workflow: solo se descarga el artefacto generado.
+on:
+  workflow_run:
+    workflows: ['PR Welcome']
+    types: [completed]
+
+permissions:
+  actions: read
+  contents: read
+  pull-requests: write
+  issues: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    if: github.event.workflow_run.event == 'pull_request'
+    steps:
+      - name: Download validation result
+        uses: actions/download-artifact@v4
+        with:
+          name: validation-result
+          path: .validation
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+        continue-on-error: true
+
+      - name: Resolve PR number and result
+        id: data
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+        run: |
+          if [ -f .validation/validation-result.txt ]; then
+            echo "valid=$(cat .validation/validation-result.txt)" >> "$GITHUB_OUTPUT"
+          else
+            echo "valid=false" >> "$GITHUB_OUTPUT"
+          fi
+
+          if [ -f .validation/validation-message.md ]; then
+            {
+              echo "message<<EOF_MESSAGE"
+              cat .validation/validation-message.md
+              echo ""
+              echo "EOF_MESSAGE"
+            } >> "$GITHUB_OUTPUT"
+          else
+            {
+              echo "message<<EOF_MESSAGE"
+              echo '❌ No se pudo completar la validación del tema. Por favor, revisá la estructura del PR.'
+              echo ''
+              echo '📚 Guía oficial: https://dev.cubiclauncher.org/docs/es-ES/guias/crear-tema'
+              echo ""
+              echo "EOF_MESSAGE"
+            } >> "$GITHUB_OUTPUT"
+          fi
+
+          # El número de PR se resuelve desde la API con el run id, nunca desde
+          # contenido del PR, para evitar inyección de comentarios a otro PR.
+          pr=$(gh api "repos/$REPO/actions/runs/$RUN_ID" --jq '.pull_requests[0].number // empty')
+          if [ -z "$pr" ]; then
+            echo "No se pudo resolver el PR del run $RUN_ID" >&2
+            exit 1
+          fi
+          echo "pr=$pr" >> "$GITHUB_OUTPUT"
+
+      - name: Add Theme Pending label
+        if: steps.data.outputs.valid == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ steps.data.outputs.pr }}
+          REPO: ${{ github.repository }}
+        run: gh pr edit "$PR" --repo "$REPO" --add-label "Theme Pending" --remove-label "Theme Needs Fix"
+
+      - name: Add Theme Needs Fix label
+        if: steps.data.outputs.valid == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ steps.data.outputs.pr }}
+          REPO: ${{ github.repository }}
+        run: gh pr edit "$PR" --repo "$REPO" --add-label "Theme Needs Fix" --remove-label "Theme Pending"
+
+      - name: Comment welcome message
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ steps.data.outputs.pr }}
+          REPO: ${{ github.repository }}
+          MESSAGE: ${{ steps.data.outputs.message }}
+        run: gh pr comment "$PR" --repo "$REPO" --body "$MESSAGE"
