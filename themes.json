@@ -4714,12 +4714,12 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/skypegg/Meadow_Daylight/V1/Inject.css"
           },
           {
-            "name": "Meadow.webp",
-            "url": "https://themes.cubiclauncher.org/src/skypegg/Meadow_Daylight/V1/Meadow.2026cc72.webp"
-          },
-          {
             "name": "Meta.toml",
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/skypegg/Meadow_Daylight/V1/Meta.toml"
+          },
+          {
+            "name": "Meadow.webp",
+            "url": "https://themes.cubiclauncher.org/src/skypegg/Meadow_Daylight/V1/Meadow.2026cc72.webp"
           },
           {
             "name": "preview.png",
@@ -4732,6 +4732,52 @@
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/skypegg/Meadow_Daylight/V1/preview.51e35813.png",
     "date": "2026-12-13T00:53:23Z"
+  },
+  {
+    "id": "skypegg-ribbon",
+    "slug": "skypegg-ribbon",
+    "name": "Ribbon",
+    "author": "skypegg",
+    "tags": [],
+    "dirPath": "src/skypegg/Ribbon",
+    "description": "# Ribbon\n\nCrema, rosa y violeta con detalles de frambuesa.",
+    "verified": false,
+    "versions": [
+      {
+        "version": "V1",
+        "previewUrl": "https://themes.cubiclauncher.org/src/skypegg/Ribbon/V1/preview.7b6d3930.png",
+        "showcaseUrl": null,
+        "dirPath": "src/skypegg/Ribbon/V1",
+        "date": "2026-12-13T05:28:38Z",
+        "changelog": null,
+        "files": [
+          {
+            "name": "Definition.toml",
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/skypegg/Ribbon/V1/Definition.toml"
+          },
+          {
+            "name": "Inject.css",
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/skypegg/Ribbon/V1/Inject.css"
+          },
+          {
+            "name": "Meta.toml",
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/skypegg/Ribbon/V1/Meta.toml"
+          },
+          {
+            "name": "bg.webp",
+            "url": "https://themes.cubiclauncher.org/src/skypegg/Ribbon/V1/bg.aa532330.webp"
+          },
+          {
+            "name": "preview.png",
+            "url": "https://themes.cubiclauncher.org/src/skypegg/Ribbon/V1/preview.7b6d3930.png"
+          }
+        ],
+        "injectsCss": true
+      }
+    ],
+    "latestVersion": "V1",
+    "previewUrl": "https://themes.cubiclauncher.org/src/skypegg/Ribbon/V1/preview.7b6d3930.png",
+    "date": "2026-12-13T05:28:38Z"
   },
   {
     "id": "skypegg-subaru",
