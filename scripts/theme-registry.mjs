@@ -1,7 +1,9 @@
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 
 export const MAX_EXTENDS_DEPTH = 8;
+export const HASH_LENGTH = 64;
 
 const KNOWN_TYPOGRAPHY_FIELDS = new Set([
   "family",
@@ -396,4 +398,133 @@ export function getDependentVersionDirs(changedDirs, registry) {
   }
 
   return [...result];
+}
+
+const TEXT_FILE_RE = /\.(toml|css|md|txt)$/i;
+const R2_CONTENT_HASH_RE = /\.([a-f0-9]{8})(?=\.[^.]+$)/;
+
+function compareNames(a, b) {
+  return a < b ? -1 : a > b ? 1 : 0;
+}
+
+function isTextFileName(name) {
+  return TEXT_FILE_RE.test(name);
+}
+
+export function hashFileContent(filePath) {
+  return createHash("sha256").update(fs.readFileSync(filePath)).digest("hex");
+}
+
+export function computeVersionHash(
+  entries,
+  { identity = "", extendsId = null, baseHash = null } = {}
+) {
+  const hash = createHash("sha256");
+  hash.update(`version\0${identity}\n`);
+  if (extendsId) {
+    hash.update(`extends\0${extendsId}\0${baseHash || ""}\n`);
+  }
+  const sorted = [...entries]
+    .filter((entry) => entry.name.toLowerCase() !== "preview.png")
+    .sort((a, b) => compareNames(a.name, b.name));
+  for (const entry of sorted) {
+    hash.update(`${entry.name}\0${entry.digest}\n`);
+  }
+  return hash.digest("hex").slice(0, HASH_LENGTH);
+}
+
+export function computeThemeHash(entries, latestVersionHash = "", identity = "") {
+  const hash = createHash("sha256");
+  hash.update(`theme\0${identity}\n`);
+  const sorted = [...entries].sort((a, b) => compareNames(a.name, b.name));
+  for (const entry of sorted) {
+    hash.update(`${entry.name}\0${entry.digest}\n`);
+  }
+  hash.update(`latest\0${latestVersionHash}\n`);
+  return hash.digest("hex").slice(0, HASH_LENGTH);
+}
+
+function digestForEntry(repoRoot, versionDirPath, entry) {
+  const abs = path.join(repoRoot, versionDirPath, entry.name);
+  if (isTextFileName(entry.name) && fs.existsSync(abs)) {
+    return hashFileContent(abs);
+  }
+  const url = typeof entry.url === "string" ? entry.url : "";
+  const r2Hash = url.match(R2_CONTENT_HASH_RE);
+  if (r2Hash) return r2Hash[1];
+  if (fs.existsSync(abs)) return hashFileContent(abs);
+  return url;
+}
+
+function collectThemeLevelEntries(dir, base = "") {
+  if (!fs.existsSync(dir)) return [];
+  const entries = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (entry.name.startsWith(".")) continue;
+    if (!base && entry.isDirectory() && /^V\d+$/i.test(entry.name)) continue;
+    const rel = base ? `${base}/${entry.name}` : entry.name;
+    const abs = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      entries.push(...collectThemeLevelEntries(abs, rel));
+    } else if (entry.isFile()) {
+      try {
+        entries.push({ name: rel, digest: hashFileContent(abs) });
+      } catch {}
+    }
+  }
+  return entries;
+}
+
+export function computeCatalogHashes(themes, { registry, repoRoot }) {
+  const versionByDir = new Map();
+  for (const theme of themes) {
+    for (const version of theme.versions || []) {
+      versionByDir.set(version.dirPath, version);
+    }
+  }
+
+  const resolved = new Map();
+  const resolving = new Set();
+
+  function resolveVersion(version) {
+    const key = version.dirPath;
+    if (resolved.has(key)) return resolved.get(key);
+    if (resolving.has(key)) return "";
+    resolving.add(key);
+
+    const entries = (version.files || []).map((entry) => ({
+      name: entry.name,
+      digest: digestForEntry(repoRoot, version.dirPath, entry),
+    }));
+    const extendsId = normalizeExtends(version.extends);
+    let baseHash = null;
+    if (extendsId) {
+      const base = findBase(registry, extendsId);
+      if (base.status === "ok") {
+        const baseVersion = versionByDir.get(base.version.relativeDir);
+        if (baseVersion) baseHash = resolveVersion(baseVersion);
+      }
+    }
+
+    const hash = computeVersionHash(entries, {
+      identity: version.dirPath,
+      extendsId,
+      baseHash,
+    });
+    resolving.delete(key);
+    resolved.set(key, hash);
+    return hash;
+  }
+
+  for (const theme of themes) {
+    const versions = theme.versions || [];
+    for (const version of versions) {
+      version.hash = resolveVersion(version);
+    }
+    const latest = versions[0];
+    const themeEntries = collectThemeLevelEntries(path.join(repoRoot, theme.dirPath));
+    theme.hash = computeThemeHash(themeEntries, latest?.hash || "", theme.dirPath);
+  }
+
+  return themes;
 }

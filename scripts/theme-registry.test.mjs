@@ -5,7 +5,10 @@ import path from "node:path";
 import test from "node:test";
 import {
   buildThemeRegistry,
+  computeCatalogHashes,
   computeInstalledId,
+  computeThemeHash,
+  computeVersionHash,
   getDependentVersionDirs,
   mergeDefinitions,
   normalizeExtends,
@@ -177,4 +180,122 @@ test("expande previews a los temas dependientes", (t) => {
 
   assert.ok(expanded.includes("src/Base/Tema/V1"));
   assert.ok(expanded.includes("src/Child/Tema/V1"));
+});
+
+test("calcula hashes SHA-256 únicos por versión y excluye preview.png", () => {
+  const entries = [
+    { name: "Definition.toml", digest: "abc" },
+    { name: "bg.png", digest: "deadbeef" },
+  ];
+  const identity = "src/Autor/Tema/V1";
+  const hash = computeVersionHash(entries, { identity });
+
+  assert.match(hash, /^[a-f0-9]{64}$/);
+  assert.equal(
+    computeVersionHash([...entries].reverse(), { identity }),
+    hash
+  );
+  assert.equal(
+    computeVersionHash([...entries, { name: "preview.png", digest: "cambia" }], {
+      identity,
+    }),
+    hash
+  );
+  assert.notEqual(
+    computeVersionHash(entries, { identity: "src/Autor/Otro/V1" }),
+    hash
+  );
+  assert.notEqual(
+    computeVersionHash([
+      { name: "Definition.toml", digest: "otro" },
+      { name: "bg.png", digest: "deadbeef" },
+    ], { identity }),
+    hash
+  );
+
+  const themeHash = computeThemeHash([], hash, "src/Autor/Tema");
+  assert.match(themeHash, /^[a-f0-9]{64}$/);
+  assert.notEqual(themeHash, hash);
+  assert.notEqual(computeThemeHash([], hash, "src/Autor/Otro"), themeHash);
+});
+
+test("los hashes del catálogo propagan herencia y cambios de theme.md", (t) => {
+  const src = createFixture(t);
+  const repoRoot = path.dirname(src);
+  writeTheme(
+    src,
+    "Base",
+    "Tema",
+    "V1",
+    'name = "Tema"\nauthor = "Base"\n',
+    '[colors]\naccent = "#111111"\n'
+  );
+  writeTheme(
+    src,
+    "Child",
+    "Tema",
+    "V1",
+    'name = "Tema"\nauthor = "Child"\nextends = "tema_base"\n',
+    '[colors]\naccent = "#222222"\n'
+  );
+  fs.writeFileSync(path.join(src, "Base", "Tema", "theme.md"), "base");
+  fs.writeFileSync(path.join(src, "Child", "Tema", "theme.md"), "child");
+
+  const registry = buildThemeRegistry(src);
+  const makeThemes = () => [
+    {
+      dirPath: "src/Base/Tema",
+      versions: [
+        {
+          version: "V1",
+          dirPath: "src/Base/Tema/V1",
+          files: [{ name: "Definition.toml" }, { name: "Meta.toml" }],
+        },
+      ],
+    },
+    {
+      dirPath: "src/Child/Tema",
+      versions: [
+        {
+          version: "V1",
+          dirPath: "src/Child/Tema/V1",
+          extends: "tema_base",
+          files: [{ name: "Definition.toml" }, { name: "Meta.toml" }],
+        },
+      ],
+    },
+  ];
+
+  const themes = makeThemes();
+  computeCatalogHashes(themes, { registry, repoRoot });
+  const allHashes = [];
+  for (const theme of themes) {
+    assert.match(theme.hash, /^[a-f0-9]{64}$/);
+    allHashes.push(theme.hash);
+    for (const version of theme.versions) {
+      assert.match(version.hash, /^[a-f0-9]{64}$/);
+      allHashes.push(version.hash);
+    }
+  }
+  assert.equal(new Set(allHashes).size, allHashes.length);
+  const childVersionHash = themes[1].versions[0].hash;
+  const childThemeHash = themes[1].hash;
+
+  fs.writeFileSync(
+    path.join(src, "Base", "Tema", "V1", "Definition.toml"),
+    '[colors]\naccent = "#999999"\n'
+  );
+  const afterBaseChange = makeThemes();
+  computeCatalogHashes(afterBaseChange, { registry, repoRoot });
+  assert.notEqual(afterBaseChange[1].versions[0].hash, childVersionHash);
+  assert.notEqual(afterBaseChange[1].hash, childThemeHash);
+
+  fs.writeFileSync(path.join(src, "Child", "Tema", "theme.md"), "child changed");
+  const afterThemeMdChange = makeThemes();
+  computeCatalogHashes(afterThemeMdChange, { registry, repoRoot });
+  assert.notEqual(afterThemeMdChange[1].hash, afterBaseChange[1].hash);
+  assert.equal(
+    afterThemeMdChange[1].versions[0].hash,
+    afterBaseChange[1].versions[0].hash
+  );
 });

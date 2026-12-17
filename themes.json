@@ -38,12 +38,14 @@
             "url": "https://themes.cubiclauncher.org/src/4xnl/Colorful/V1/preview.57b5e255.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "ee55204031edc6d57af8ea976232af6bf97cf2b4aa3d9fadf2c54c6525f2aae2"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/4xnl/Colorful/V1/preview.57b5e255.png",
-    "date": "2026-07-24T03:38:50-04:00"
+    "date": "2026-07-24T03:38:50-04:00",
+    "hash": "dab3aea9fc3a38b1588a60c744cc73741569e0fd490993475050d918f2f61df3"
   },
   {
     "id": "4xnl-frieren-aureole",
@@ -136,12 +138,14 @@
             "url": "https://themes.cubiclauncher.org/src/4xnl/Frieren_Aureole/V1/preview.35bdf8ba.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "bd981247c3a7fd47c762e0f994856189828942a5f254f4bf1cf4c88faf65206c"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/4xnl/Frieren_Aureole/V1/preview.35bdf8ba.png",
-    "date": "2026-09-10T14:51:57-06:00"
+    "date": "2026-09-10T14:51:57-06:00",
+    "hash": "e056ead548a8b7cfe918b7db40f692d5de5d02e05545021fca36ae33001bc1c7"
   },
   {
     "id": "4xnl-jadol",
@@ -182,12 +186,14 @@
             "url": "https://themes.cubiclauncher.org/src/4xnl/Jadol/V1/preview.9e670f57.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "702f25838292e19f35f8533a01cebf1be137e0b4be0f726eb8edd011de08a368"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/4xnl/Jadol/V1/preview.9e670f57.png",
-    "date": "2026-07-24T03:55:33-04:00"
+    "date": "2026-07-24T03:55:33-04:00",
+    "hash": "efb56dabda41e33bf355ddf4beb485d28d1849e829b8658f4376221b4c8b387b"
   },
   {
     "id": "4xnl-kayoko",
@@ -240,12 +246,14 @@
             "url": "https://themes.cubiclauncher.org/src/4xnl/Kayoko/V1/preview.5a9a1de1.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "648ce76bc02f4aee98d7c1acff332b85da20f3c26e8b81d6c58e959fb6ac90e1"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/4xnl/Kayoko/V1/preview.5a9a1de1.png",
-    "date": "2026-07-24T02:34:20-04:00"
+    "date": "2026-07-24T02:34:20-04:00",
+    "hash": "4906fecbaeb90b5bce775582df82b338f7146937ce24ab7954866d5e6a9da05c"
   },
   {
     "id": "4xnl-mie-after-school",
@@ -330,12 +338,14 @@
             "url": "https://themes.cubiclauncher.org/src/4xnl/Mie_After_School/V1/preview.00fa2a59.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "61a04b6904615ae4eebdaf90d2fc12295c5c58d5b74a318e72c441f4141a78e1"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/4xnl/Mie_After_School/V1/preview.00fa2a59.png",
-    "date": "2026-09-09T19:42:06-06:00"
+    "date": "2026-09-09T19:42:06-06:00",
+    "hash": "abb8d9b8b1904aa14da4d1bd136c4cd330a8c90a4a8c9f4783e4adfcaf88af97"
   },
   {
     "id": "4xnl-cherry",
@@ -380,12 +390,14 @@
             "url": "https://themes.cubiclauncher.org/src/4xnl/cherry/V1/showcase.bad6d1cc.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "8f993a84b579b0b269435e832e7a1398a23f0753f6ab89e112d858741ebab5c3"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/4xnl/cherry/V1/preview.58513513.png",
-    "date": "2026-07-29T22:15:35-06:00"
+    "date": "2026-07-29T22:15:35-06:00",
+    "hash": "6ba22e891fd159e15b2a6c107d4c02bffa88b04883d000407d7a41aa23328fc6"
   },
   {
     "id": "cubiclauncher-bedrockore",
@@ -630,7 +642,8 @@
             "url": "https://themes.cubiclauncher.org/src/CubicLauncher/BedrockOre/V2/preview.bc49e122.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "a973aa859d30cf84c8d94dcf3de1158e1bce19dfc9c0268718c0533d77106a32"
       },
       {
         "version": "V1",
@@ -857,12 +870,14 @@
             "url": "https://themes.cubiclauncher.org/src/CubicLauncher/BedrockOre/V1/preview.746b0226.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "d9877b82f5e7075a66a82bac8df14397a2787d5ff2c52d3bc36312cf041b376c"
       }
     ],
     "latestVersion": "V2",
     "previewUrl": "https://themes.cubiclauncher.org/src/CubicLauncher/BedrockOre/V2/preview.bc49e122.png",
-    "date": "2026-10-04T23:48:57-03:00"
+    "date": "2026-10-04T23:48:57-03:00",
+    "hash": "f088c36fea8c8fe39dc3aa9e98485807048c690d1eefed00f9aec1581880a1ec"
   },
   {
     "id": "cubiclauncher-retrospectrum",
@@ -911,12 +926,14 @@
             "url": "https://themes.cubiclauncher.org/src/CubicLauncher/RetroSpectrum/V1/preview.4c0174a5.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "727f13d82c568e9ff811054d677d22ea6b4698bf120906ff46e9c27a1dd24752"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/CubicLauncher/RetroSpectrum/V1/preview.4c0174a5.png",
-    "date": "2026-09-05T10:08:37-06:00"
+    "date": "2026-09-05T10:08:37-06:00",
+    "hash": "eea6ff74f9a159a755e55e47992c10ff4b05e9c6f8fb96359fc3695fc22c7a46"
   },
   {
     "id": "cubiclauncher-signature-amber",
@@ -961,12 +978,14 @@
             "url": "https://themes.cubiclauncher.org/src/CubicLauncher/Signature Amber/V1/preview.0fe64801.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "988916540a491785810b1bdd681a9d29e0aaacee4a741c3dbfdb1cff3776f9cf"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/CubicLauncher/Signature Amber/V1/preview.0fe64801.png",
-    "date": "2026-07-24T00:00:59-04:00"
+    "date": "2026-07-24T00:00:59-04:00",
+    "hash": "0e8ed23a374dbe433d9d1cfa84147ec2f9cbd0dbdae2140afe41ae0bdaf0969b"
   },
   {
     "id": "cubiclauncher-signature-classic",
@@ -1011,12 +1030,14 @@
             "url": "https://themes.cubiclauncher.org/src/CubicLauncher/Signature Classic/V1/preview.c2966020.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "2ec345f8417a77b60b959af14f2722d0010a6ebf9b85ca449ca935b029a3e29d"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/CubicLauncher/Signature Classic/V1/preview.c2966020.png",
-    "date": "2026-07-24T00:00:59-04:00"
+    "date": "2026-07-24T00:00:59-04:00",
+    "hash": "612c559a067bea742eff042452bd1106cc121792b713c45dd42a1df74ce2597d"
   },
   {
     "id": "cubiclauncher-signature-dark",
@@ -1061,12 +1082,14 @@
             "url": "https://themes.cubiclauncher.org/src/CubicLauncher/Signature Dark/V1/preview.08568e46.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "3af13790820c815b1399499623135293ec35bedc79cadac055c80638cbcb2283"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/CubicLauncher/Signature Dark/V1/preview.08568e46.png",
-    "date": "2026-07-24T00:00:59-04:00"
+    "date": "2026-07-24T00:00:59-04:00",
+    "hash": "3eb953107d85d9f7501836fb2caeadbe03afe1f17f1a9d40af2d2b5e485f1b47"
   },
   {
     "id": "cubiclauncher-signature-frost",
@@ -1111,12 +1134,14 @@
             "url": "https://themes.cubiclauncher.org/src/CubicLauncher/Signature Frost/V1/preview.0665e59b.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "8e18164880baa02e1616df0ce03721066b013aec7feebf880e1408f81b81a563"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/CubicLauncher/Signature Frost/V1/preview.0665e59b.png",
-    "date": "2026-07-24T00:00:59-04:00"
+    "date": "2026-07-24T00:00:59-04:00",
+    "hash": "d9fbc6c7d3578370e95ab7ca17cd677fae814c049301a983536061a89796a38d"
   },
   {
     "id": "cubiclauncher-halloween-2026",
@@ -1153,12 +1178,14 @@
             "url": "https://themes.cubiclauncher.org/src/CubicLauncher/halloween-2026/V1/preview.6d1bf195.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "0ba88b666745634effe9d81193602756145c7fbed3b353098af62012bc3e62a9"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/CubicLauncher/halloween-2026/V1/preview.6d1bf195.png",
-    "date": "2026-11-02T10:32:55-06:00"
+    "date": "2026-11-02T10:32:55-06:00",
+    "hash": "a4895262e93703aa4c40b86cde7c198933c377adcd61d827ca3ab0d6fa982c92"
   },
   {
     "id": "edgajuman-cyberpunk",
@@ -1211,7 +1238,8 @@
             "url": "https://themes.cubiclauncher.org/src/Edgajuman/Cyberpunk/V3/preview.fe4afb5f.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "27ae4aa5c357bd1c7772d1d8f25a87ede45d94790a9bf846d6c4fa243ad23d81"
       },
       {
         "version": "V2",
@@ -1254,7 +1282,8 @@
             "url": "https://themes.cubiclauncher.org/src/Edgajuman/Cyberpunk/V2/preview.2773c933.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "a8566a278c2a460d5e69f53817fda19a15ebb67b5e73d0e81e3e786cdc66e7d4"
       },
       {
         "version": "V1",
@@ -1293,12 +1322,14 @@
             "url": "https://themes.cubiclauncher.org/src/Edgajuman/Cyberpunk/V1/preview.d1395ca7.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "49d6a8d7fb12763f832b234f6a71d07d979a78f10d03a39960860a64d69f9ebe"
       }
     ],
     "latestVersion": "V3",
     "previewUrl": "https://themes.cubiclauncher.org/src/Edgajuman/Cyberpunk/V3/preview.fe4afb5f.png",
-    "date": "2026-07-24T00:00:59-04:00"
+    "date": "2026-07-24T00:00:59-04:00",
+    "hash": "ea8a4cfef7f85a57556d8447981b53d65a8e33243da559414ebc48d415c39d24"
   },
   {
     "id": "edgajuman-shoko",
@@ -1335,12 +1366,14 @@
             "url": "https://themes.cubiclauncher.org/src/Edgajuman/Shoko/V1/preview.cf62fadd.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "1dba241caf64586e4580b53576491e6060bc52d4c58fe76e4fed9790552accde"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Edgajuman/Shoko/V1/preview.cf62fadd.png",
-    "date": "2026-07-28T23:49:06-06:00"
+    "date": "2026-07-28T23:49:06-06:00",
+    "hash": "8e799588b84377436e90de9a14484412016c8f9fb31966ba35154f879843cd88"
   },
   {
     "id": "edgajuman-white-anime",
@@ -1385,12 +1418,14 @@
             "url": "https://themes.cubiclauncher.org/src/Edgajuman/White_Anime/V1/preview.f875d26c.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "bf776ef4daa5180da47e93cba0ac6d24de78a0e37bd9435ec48e3166642cb8d8"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Edgajuman/White_Anime/V1/preview.f875d26c.png",
-    "date": "2026-07-29T21:17:01-06:00"
+    "date": "2026-07-29T21:17:01-06:00",
+    "hash": "158f7032028c1532a8d4248b7a4b4e9503e8be04c33ba5ff3b5cbe617f373fcc"
   },
   {
     "id": "jhojan-aquacat",
@@ -1427,12 +1462,14 @@
             "url": "https://themes.cubiclauncher.org/src/Jhojan/AquaCat/V1/preview.c50f89ef.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "9ddbb18722469367033e0d5741e06fc533d29b1566884bbf615cf84817ac0d31"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Jhojan/AquaCat/V1/preview.c50f89ef.png",
-    "date": "2026-09-20T17:15:57-06:00"
+    "date": "2026-09-20T17:15:57-06:00",
+    "hash": "da200f305b1841efe98d50815cbebf4f772b639b4a0d74d1aceeb077fe0f16d2"
   },
   {
     "id": "jhojan-crimsoneyeinverted",
@@ -1469,12 +1506,14 @@
             "url": "https://themes.cubiclauncher.org/src/Jhojan/CrimsonEyeInverted/V1/preview.838cb3f1.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "d41c28e4a2cdd24dc8a137716f8f1b55437f75817515420454c825b21d8ce1bd"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Jhojan/CrimsonEyeInverted/V1/preview.838cb3f1.png",
-    "date": "2026-09-20T17:05:33-06:00"
+    "date": "2026-09-20T17:05:33-06:00",
+    "hash": "6d17ef9269ba99632139f64aedf8f9467394fa2a2998d9a72a0a9c9765b4cc0c"
   },
   {
     "id": "jhojan-crimsonmoon",
@@ -1511,12 +1550,14 @@
             "url": "https://themes.cubiclauncher.org/src/Jhojan/CrimsonMoon/V1/preview.eb3e3db7.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "93bdac563658f319421897b0f0beb82fa2e2b8e388f043b88a6f18a59e4f4194"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Jhojan/CrimsonMoon/V1/preview.eb3e3db7.png",
-    "date": "2026-09-20T17:05:33-06:00"
+    "date": "2026-09-20T17:05:33-06:00",
+    "hash": "1799a8a507c335af1cb07f77b11246efc138fde141a0408ae47e875f3c9a4f92"
   },
   {
     "id": "jhojan-goldenhour",
@@ -1553,12 +1594,14 @@
             "url": "https://themes.cubiclauncher.org/src/Jhojan/GoldenHour/V1/preview.9ab17cf6.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "4e4105a48902f8da4b6a4dc7e40720df76e5e3993c31f7bacd20e8db718cec64"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Jhojan/GoldenHour/V1/preview.9ab17cf6.png",
-    "date": "2026-09-20T17:05:33-06:00"
+    "date": "2026-09-20T17:05:33-06:00",
+    "hash": "7331308b804af712513879c735acd27f7661f84127fc2eb1ab52268fdd1c9d22"
   },
   {
     "id": "jhojan-mistyforest",
@@ -1595,12 +1638,14 @@
             "url": "https://themes.cubiclauncher.org/src/Jhojan/MistyForest/V1/preview.1d62bc0e.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "9ca3883bb1ef278c9914cf168e6aa8d6d167492c0adda496aa3223ea5fd8e58e"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Jhojan/MistyForest/V1/preview.1d62bc0e.png",
-    "date": "2026-09-20T17:05:33-06:00"
+    "date": "2026-09-20T17:05:33-06:00",
+    "hash": "7e01ba192621181b0ca162ea5bafe1b709a6bb51af3f485e750dc0a914bd486f"
   },
   {
     "id": "jhojan-starliteyes",
@@ -1637,12 +1682,14 @@
             "url": "https://themes.cubiclauncher.org/src/Jhojan/StarlitEyes/V1/preview.c71c3d46.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "9b943623c0bbe0a0098812f0c5e948df77dd9bed4ed7c6199cbf7f7042293681"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Jhojan/StarlitEyes/V1/preview.c71c3d46.png",
-    "date": "2026-09-20T17:05:33-06:00"
+    "date": "2026-09-20T17:05:33-06:00",
+    "hash": "01447bdffeed8bd6714f092abe035ac43a41f5e182db5f20aae7d3c02c9c2c1e"
   },
   {
     "id": "mpg-shizukayoshimoto",
@@ -1691,12 +1738,14 @@
             "url": "https://themes.cubiclauncher.org/src/MPG/ShizukaYoshimoto/V1/preview.d7d46895.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "8d747b3bfa476c9a8a9db0505fce5c3d6652cacbcfcb7c57fc6f7f1fe95c7135"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/MPG/ShizukaYoshimoto/V1/preview.d7d46895.png",
-    "date": "2026-09-13T11:57:24-06:00"
+    "date": "2026-09-13T11:57:24-06:00",
+    "hash": "4f644fd6e6013f798e28c2b4c8caae9b2177d8b6b6ae83af2609e0bd88d59645"
   },
   {
     "id": "mpg-waguri",
@@ -1737,12 +1786,14 @@
             "url": "https://themes.cubiclauncher.org/src/MPG/Waguri/V1/waguri.cc73570c.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "bee42770e4ca80a7719be8e217f506c4513e742f11e8894dee01c5a553964187"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/MPG/Waguri/V1/preview.0a8c4cb4.png",
-    "date": "2026-07-24T03:40:25-04:00"
+    "date": "2026-07-24T03:40:25-04:00",
+    "hash": "c842189c46f2a8393f7e5d53cdde2f6be97da7cc70db97a717972a5e27fc69eb"
   },
   {
     "id": "mpg-zerotwo",
@@ -1783,12 +1834,14 @@
             "url": "https://themes.cubiclauncher.org/src/MPG/ZeroTwo/V1/zerotwo.75713eb9.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "dff27152e2102995bdebfb9582065a3059c8d182c4298f4a80002a0d5d767fd6"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/MPG/ZeroTwo/V1/preview.0d2501bc.png",
-    "date": "2026-07-24T03:40:25-04:00"
+    "date": "2026-07-24T03:40:25-04:00",
+    "hash": "1ca23c44eaa0306f30259ad3e471042c286823b3181367a404f61bf291bb2284"
   },
   {
     "id": "mel-roses-nexus0-darck",
@@ -1833,12 +1886,14 @@
             "url": "https://themes.cubiclauncher.org/src/Mel_Roses/Nexus0 Darck/V1/preview.955988f0.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "f1406755f8ed5c9bfe1fcc506d17aa91574ae2a57171c8d4bb2ff3ede9c84206"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Mel_Roses/Nexus0 Darck/V1/preview.955988f0.png",
-    "date": "2026-11-14T17:35:33-06:00"
+    "date": "2026-11-14T17:35:33-06:00",
+    "hash": "303243072f2169dd12f7f54b0033bf0ad59a1e8f9a24c617db3beefc5c2cfeac"
   },
   {
     "id": "mel-roses-nexus0-light",
@@ -1883,12 +1938,14 @@
             "url": "https://themes.cubiclauncher.org/src/Mel_Roses/Nexus0 Light/V1/preview.c7b6c2d9.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "f99aa6a67897682ae5439bee11f143b2872b507ae776855d3c4e78440baee219"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Mel_Roses/Nexus0 Light/V1/preview.c7b6c2d9.png",
-    "date": "2026-11-14T17:35:33-06:00"
+    "date": "2026-11-14T17:35:33-06:00",
+    "hash": "064f2d72be77b1ddea9f7178f524f783f8fac5f9e7ae05f495e1313dec2df0de"
   },
   {
     "id": "notstaff-aquablush",
@@ -1929,12 +1986,14 @@
             "url": "https://themes.cubiclauncher.org/src/Notstaff/AquaBlush/V1/preview.dcc887cf.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "eb546ae10611efb4003b34828bdbd8c402ff2406bbaeaa4fd84e35c6c71ce3c8"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/AquaBlush/V1/preview.dcc887cf.png",
-    "date": "2026-09-05T06:36:28-06:00"
+    "date": "2026-09-05T06:36:28-06:00",
+    "hash": "4d682555d20ee11778cf73f149c747178ba2295a14d28fba4448b03d5cc1d3bb"
   },
   {
     "id": "notstaff-blur",
@@ -1975,12 +2034,14 @@
             "url": "https://themes.cubiclauncher.org/src/Notstaff/Blur/V1/preview.2817af50.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "aecd7e4630eb8826f51a80c80276967f3db1a254ad9eb28d97c22e04c2ef732b"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Blur/V1/preview.2817af50.png",
-    "date": "2026-07-24T03:40:25-04:00"
+    "date": "2026-07-24T03:40:25-04:00",
+    "hash": "9f8fd947c85ea31003a4952e1fa4259cea699939b9d90b757373c7795a7c7de2"
   },
   {
     "id": "notstaff-bunnygirl",
@@ -2021,12 +2082,14 @@
             "url": "https://themes.cubiclauncher.org/src/Notstaff/BunnyGirl/V1/preview.c02e8d92.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "9cdc7eaed9d367b477d1dd23a9badacbcc2776e9693399a6c72a355cdb634df1"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/BunnyGirl/V1/preview.c02e8d92.png",
-    "date": "2026-09-09T00:29:37-06:00"
+    "date": "2026-09-09T00:29:37-06:00",
+    "hash": "9213945f4307181f05708ac96ba84889055bce7951ce21a0334450d40757a3bd"
   },
   {
     "id": "notstaff-cieloeterno",
@@ -2067,12 +2130,14 @@
             "url": "https://themes.cubiclauncher.org/src/Notstaff/CieloEterno/V1/preview.1bf63aa4.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "4ba5b608e9ad40ea5be0b794fa6dbf5df30ff3e38858f82123bff1a57eceee11"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/CieloEterno/V1/preview.1bf63aa4.png",
-    "date": "2026-11-09T18:05:17-06:00"
+    "date": "2026-11-09T18:05:17-06:00",
+    "hash": "473b432453899318864ba126a2060f8798fdda9af715e72442503d752abfb240"
   },
   {
     "id": "notstaff-clang",
@@ -2121,12 +2186,14 @@
             "url": "https://themes.cubiclauncher.org/src/Notstaff/Clang/V1/preview.124cd8e8.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "170177d70ed8a6cbaf6af62f74567fd561e43081f21b8db32d6c69a3fc33e4d4"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Clang/V1/preview.124cd8e8.png",
-    "date": "2026-07-24T00:00:59-04:00"
+    "date": "2026-07-24T00:00:59-04:00",
+    "hash": "296573013f246e17a8ddd8ac11a056e0c0ea4a5ad802b7413989f0a40fb9a803"
   },
   {
     "id": "notstaff-inkwitch",
@@ -2179,12 +2246,14 @@
             "url": "https://themes.cubiclauncher.org/src/Notstaff/InkWitch/V1/preview.8434ee87.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "c2dbdee385953cfb014b124d837bb4c41975870874749f117a7a79146711170d"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/InkWitch/V1/preview.8434ee87.png",
-    "date": "2026-09-19T12:55:03-06:00"
+    "date": "2026-09-19T12:55:03-06:00",
+    "hash": "74e515064c372ee5202770be0521fe8092fc595957346ec1937c71f77820ab78"
   },
   {
     "id": "notstaff-islakeepsake",
@@ -2245,12 +2314,14 @@
             "url": "https://themes.cubiclauncher.org/src/Notstaff/IslaKeepsake/V1/preview.e36a9cee.svg"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "24c80b83371cf14477bf126fee857234ed326b0758f2e31a1fd5af83a9dc2a2d"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/IslaKeepsake/V1/preview.8ec439b2.png",
-    "date": "2026-09-20T18:15:26-06:00"
+    "date": "2026-09-20T18:15:26-06:00",
+    "hash": "bb13a46f42a64ce5d1c91146e567b119359d222e1c4ff14adb3c262836339fae"
   },
   {
     "id": "notstaff-lain-theme",
@@ -2307,7 +2378,8 @@
             "url": "https://themes.cubiclauncher.org/src/Notstaff/Lain Theme/V2/preview.dd5b69e8.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "4035ff42d1975d88e6defe2a73abdc789c90433a6c8c87930318bd7c854e71fd"
       },
       {
         "version": "V1",
@@ -2346,12 +2418,14 @@
             "url": "https://themes.cubiclauncher.org/src/Notstaff/Lain Theme/V1/preview.69a643e4.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "3dea95a15739ca1b5cf0a745ba71e8e5a62bb717db4280c352f0d24319d180d7"
       }
     ],
     "latestVersion": "V2",
     "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Lain Theme/V2/preview.dd5b69e8.png",
-    "date": "2026-07-24T00:00:59-04:00"
+    "date": "2026-07-24T00:00:59-04:00",
+    "hash": "4b3eadf63d100c33bcbded2cc48138d50a611707bc2d933ac247f0edae990318"
   },
   {
     "id": "notstaff-lainpanic",
@@ -2390,14 +2464,16 @@
         ],
         "injectsCss": false,
         "extends": "lain_santiagolxx",
-        "extendsTheme": "santiagolxx-lain"
+        "extendsTheme": "santiagolxx-lain",
+        "hash": "8bfe0b7b5999c813067c30d742387563c684506c5303e33cb75f45b1f7aef77f"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/LainPanic/V1/preview.4137ca37.png",
     "date": "2026-11-05T19:31:06-06:00",
     "extends": "lain_santiagolxx",
-    "extendsTheme": "santiagolxx-lain"
+    "extendsTheme": "santiagolxx-lain",
+    "hash": "e42f2380a8cdb79e2aa25115b2bdd2ac77fdee0636cfd6b22afa32ebdd8d9ddf"
   },
   {
     "id": "notstaff-louise",
@@ -2446,12 +2522,14 @@
             "url": "https://themes.cubiclauncher.org/src/Notstaff/Louise/V1/preview.0213af5b.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "f963ab9f66ed7045650d9e5ca33bcf852dec5d4356ad9ff31afc63e98123215f"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Louise/V1/preview.0213af5b.png",
-    "date": "2026-07-24T00:00:59-04:00"
+    "date": "2026-07-24T00:00:59-04:00",
+    "hash": "769ec4765c9671142b1d7d14146d56bd22039a2b1b4601d7a21b2eb63747b65e"
   },
   {
     "id": "notstaff-memento",
@@ -2492,12 +2570,14 @@
             "url": "https://themes.cubiclauncher.org/src/Notstaff/Memento/V1/preview.5ea932bc.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "aa869a078f29828776f8ee585a58bab97aab68ce53d8ce8d600bc38b09d9e633"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Memento/V1/preview.5ea932bc.png",
-    "date": "2026-09-09T01:38:28-06:00"
+    "date": "2026-09-09T01:38:28-06:00",
+    "hash": "c3a03482dc8dafd04d1d4322f69d61211d8394044eea521f4e2b84be1a806ec9"
   },
   {
     "id": "notstaff-northern-mist",
@@ -2534,12 +2614,14 @@
             "url": "https://themes.cubiclauncher.org/src/Notstaff/Northern_Mist/V1/preview.34a29ac7.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "87d395b7be411d7e74f55559125ad063f3d494cb6c1ad5ef23e9d4c483789a7f"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Northern_Mist/V1/preview.34a29ac7.png",
-    "date": "2026-08-22T18:51:33-06:00"
+    "date": "2026-08-22T18:51:33-06:00",
+    "hash": "146358c81641e4b40c70c7027a1fd65e813b23d200359e65f47b66a0f171220a"
   },
   {
     "id": "notstaff-petalveil",
@@ -2584,12 +2666,14 @@
             "url": "https://themes.cubiclauncher.org/src/Notstaff/PetalVeil/V1/preview.53a2dc04.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "7cc162e2aad9739bc75b596ddebd86c2ddc0aa515484f3f08b74bb637af5b992"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/PetalVeil/V1/preview.53a2dc04.png",
-    "date": "2026-09-08T20:17:29-06:00"
+    "date": "2026-09-08T20:17:29-06:00",
+    "hash": "f8e15e656ee4934721a392c683c7a35c990ea7fedf84f2f6349349889a7b0884"
   },
   {
     "id": "notstaff-starlit02",
@@ -2634,12 +2718,14 @@
             "url": "https://themes.cubiclauncher.org/src/Notstaff/Starlit02/V1/preview.dd622d92.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "acd1f2a4992f008b96cb70691bffe4e668d63de3319768c77af359581b205786"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Starlit02/V1/preview.dd622d92.png",
-    "date": "2026-09-18T23:33:17-06:00"
+    "date": "2026-09-18T23:33:17-06:00",
+    "hash": "1f9ad5aca6866aa4afbab79b612290fd6a75c0debf7b50d62157e7c5aedcd04e"
   },
   {
     "id": "notstaff-tsukiko",
@@ -2692,12 +2778,14 @@
             "url": "https://themes.cubiclauncher.org/src/Notstaff/Tsukiko/V1/preview.45d6ec9b.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "59b4dbfaaf344711fd4cc9381f4d2e000fca0f405e48f8596c339f8bdddbca01"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Tsukiko/V1/preview.45d6ec9b.png",
-    "date": "2026-10-08T23:01:25-06:00"
+    "date": "2026-10-08T23:01:25-06:00",
+    "hash": "5006be9b440c54b89a31c9adf1bbfb5fa2f76f8ef2270af0d82d069e605f1c4f"
   },
   {
     "id": "notstaff-yorha",
@@ -2738,12 +2826,14 @@
             "url": "https://themes.cubiclauncher.org/src/Notstaff/YoRHa/V1/preview.92613f15.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "acaea50967bbdb8abcf5a26e71a712778dd952d2a3e012e03161736595413911"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/YoRHa/V1/preview.92613f15.png",
-    "date": "2026-08-23T21:00:55-06:00"
+    "date": "2026-08-23T21:00:55-06:00",
+    "hash": "a5dab7f4383e7d810065b52dd8e451c5207eb2d9cc9c09a4b80227995a32b0e3"
   },
   {
     "id": "notstaff-chill",
@@ -2792,12 +2882,14 @@
             "url": "https://themes.cubiclauncher.org/src/Notstaff/chill/V1/preview.23807eaa.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "8efadab07e64e9981007f393c538d350b3b9bd48294fce771eff2a70fa5defcc"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/chill/V1/preview.23807eaa.png",
-    "date": "2026-07-24T00:00:59-04:00"
+    "date": "2026-07-24T00:00:59-04:00",
+    "hash": "97e87474ceb2976286bc0db0aba59b49b62d75a205e3a4c1118fd4f1c923cec7"
   },
   {
     "id": "notstaff-windows7",
@@ -2838,12 +2930,14 @@
             "url": "https://themes.cubiclauncher.org/src/Notstaff/windows7/V1/preview.99e31754.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "f42a98183c19d1da7e9efcca97afaf89933f4317a9b2e034a67d8d87534840a5"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/windows7/V1/preview.99e31754.png",
-    "date": "2026-08-09T15:03:17-06:00"
+    "date": "2026-08-09T15:03:17-06:00",
+    "hash": "36abc84e1239eb30f8a99c65204c9dff8c8716e2512873cb3bb4cf033e59341c"
   },
   {
     "id": "santiagolxx-angel",
@@ -2892,12 +2986,14 @@
             "url": "https://themes.cubiclauncher.org/src/Santiagolxx/Angel/V1/preview.91cfc6c4.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "3fd651f2e69f11acb98abdc193731311a80c2bdda7c1dc4b66b4f975bed428a9"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Santiagolxx/Angel/V1/preview.91cfc6c4.png",
-    "date": "2026-07-25T17:29:05-04:00"
+    "date": "2026-07-25T17:29:05-04:00",
+    "hash": "2f0a35dd87574e2eca4bcc22007a15be88cf1cae696df7d564749e0626a65494"
   },
   {
     "id": "santiagolxx-engel",
@@ -2946,12 +3042,14 @@
             "url": "https://themes.cubiclauncher.org/src/Santiagolxx/Engel/V1/preview.04c828ee.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "c0d7d5dd26b200b96673cde5f74a5141874885d41bcfbde1bdc8336d76cb94dc"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Santiagolxx/Engel/V1/preview.04c828ee.png",
-    "date": "2026-07-25T06:35:48-04:00"
+    "date": "2026-07-25T06:35:48-04:00",
+    "hash": "73dcd9f5e2bf99f5829058aff5e21267c821c1a39abe34569523686a8c4c077f"
   },
   {
     "id": "santiagolxx-gengar",
@@ -3000,12 +3098,14 @@
             "url": "https://themes.cubiclauncher.org/src/Santiagolxx/Gengar/V1/preview.9e06d8a8.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "d642b825b52bccbce685e34a0918b8595affbae327ba11bf33d55091dfce6738"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Santiagolxx/Gengar/V1/preview.9e06d8a8.png",
-    "date": "2026-07-24T03:40:25-04:00"
+    "date": "2026-07-24T03:40:25-04:00",
+    "hash": "7859eef08a848d44bd38df3692de9adda31958ae0cc4e081f4f805f4b63f517d"
   },
   {
     "id": "santiagolxx-laroja",
@@ -3050,12 +3150,14 @@
             "url": "https://themes.cubiclauncher.org/src/Santiagolxx/LaRoja/v1/preview.5b184efb.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "18f9e302b31c3b20e69f4f6441fcd37610582dc794483680efff9b9a8f01f08e"
       }
     ],
     "latestVersion": "v1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Santiagolxx/LaRoja/v1/preview.5b184efb.png",
-    "date": "2026-07-24T03:40:25-04:00"
+    "date": "2026-07-24T03:40:25-04:00",
+    "hash": "9b4f014a97212a05242104b8b03bffde6c562adcec8bdc7bdda49dc307c66894"
   },
   {
     "id": "santiagolxx-lain",
@@ -3104,7 +3206,8 @@
             "url": "https://themes.cubiclauncher.org/src/Santiagolxx/Lain/V2/preview.8c5c147c.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "02399e977e43b66b0062ac248f6f05cba3e9a842004f6e63a9b6142bb82fc4e0"
       },
       {
         "version": "V1",
@@ -3143,12 +3246,14 @@
             "url": "https://themes.cubiclauncher.org/src/Santiagolxx/Lain/V1/preview.137149b6.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "9b03478369c3007409d9c4c61c7ec839872e05ab76bfe457a828f1440d12c3ab"
       }
     ],
     "latestVersion": "V2",
     "previewUrl": "https://themes.cubiclauncher.org/src/Santiagolxx/Lain/V2/preview.8c5c147c.png",
-    "date": "2026-07-24T00:00:59-04:00"
+    "date": "2026-07-24T00:00:59-04:00",
+    "hash": "f222f0d07112fe390ef5cfaec3305eb220bf1da15754ba71a4529798f4e37be5"
   },
   {
     "id": "santiagolxx-marron",
@@ -3189,12 +3294,14 @@
             "url": "https://themes.cubiclauncher.org/src/Santiagolxx/Marron/V1/preview.a7ec9d57.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "e5590b9629e0706a96a2aaeb9379f7c0949905c2db5549157933c30f581b284b"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Santiagolxx/Marron/V1/preview.a7ec9d57.png",
-    "date": "2026-07-24T02:34:20-04:00"
+    "date": "2026-07-24T02:34:20-04:00",
+    "hash": "5bfd265d0f0fdba18a670988133d3b64a054755e9604af88dbe0af357e692168"
   },
   {
     "id": "santiagolxx-moon",
@@ -3235,12 +3342,14 @@
             "url": "https://themes.cubiclauncher.org/src/Santiagolxx/Moon/V1/preview.8700f499.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "f23ce2bee06cb63326de35cc46eac9d48f0ab48a53bb84817bc82653f2a847ba"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Santiagolxx/Moon/V1/preview.8700f499.png",
-    "date": "2026-07-24T02:34:20-04:00"
+    "date": "2026-07-24T02:34:20-04:00",
+    "hash": "d720d333542c4e79274eab9e557cf17ede17b2cf8ebe6df9a597f4a3e37659e6"
   },
   {
     "id": "santiagolxx-rei",
@@ -3281,12 +3390,14 @@
             "url": "https://themes.cubiclauncher.org/src/Santiagolxx/Rei/V1/preview.5b0058f4.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "beea403783ff996f903e87f39017f24ccecdbb2b6c4e0063ef6ff146138629ab"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Santiagolxx/Rei/V1/preview.5b0058f4.png",
-    "date": "2026-07-24T02:34:20-04:00"
+    "date": "2026-07-24T02:34:20-04:00",
+    "hash": "b26d7fbde70711ac9a86643db8e1a4db41947b2de25e5b44dd6e5be3cd3750b4"
   },
   {
     "id": "santiagolxx-running",
@@ -3327,12 +3438,14 @@
             "url": "https://themes.cubiclauncher.org/src/Santiagolxx/Running/V1/preview.d8edf0ef.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "3635a45d9bb7bbcf1d627525563c936304e38b49a3e09f134650b11f58e47485"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Santiagolxx/Running/V1/preview.d8edf0ef.png",
-    "date": "2026-07-24T02:34:20-04:00"
+    "date": "2026-07-24T02:34:20-04:00",
+    "hash": "0bd9ca08b55f4ccd11df4b868527d3365814d7fec79a78772777015576cd42b0"
   },
   {
     "id": "santiagolxx-systemofadown",
@@ -3373,7 +3486,8 @@
             "url": "https://themes.cubiclauncher.org/src/Santiagolxx/SystemOfADown/V2/preview.de60c36b.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "cca411e6a396476ba28e97b09e7b94af9079f209ce2753c1ff19f375de6eb3b0"
       },
       {
         "version": "V1",
@@ -3404,12 +3518,14 @@
             "url": "https://themes.cubiclauncher.org/src/Santiagolxx/SystemOfADown/V1/preview.db7ecc92.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "9df94d4c195232c70e57ca204547e5614633c656d24dc367e71e36af89d21634"
       }
     ],
     "latestVersion": "V2",
     "previewUrl": "https://themes.cubiclauncher.org/src/Santiagolxx/SystemOfADown/V2/preview.de60c36b.png",
-    "date": "2026-09-19T02:06:30-03:00"
+    "date": "2026-09-19T02:06:30-03:00",
+    "hash": "631661b95c08c018b3adce650412aeb8a07173be260f09d1ddcf55743b8a4064"
   },
   {
     "id": "santiagolxx-worldcupafa",
@@ -3454,12 +3570,14 @@
             "url": "https://themes.cubiclauncher.org/src/Santiagolxx/WorldCupAFA/v1/preview.006aa7d0.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "de04662f98d3297cacfcfc283003186a2f39cad432a4d77e73f30e4c086ad073"
       }
     ],
     "latestVersion": "v1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Santiagolxx/WorldCupAFA/v1/preview.006aa7d0.png",
-    "date": "2026-07-24T03:40:25-04:00"
+    "date": "2026-07-24T03:40:25-04:00",
+    "hash": "31dfc2f67577ddd6d8fab286fc94ce1a741d9ee24bbccf6ee7d04eea9cb60195"
   },
   {
     "id": "santiagolxx-yuuki",
@@ -3496,12 +3614,14 @@
             "url": "https://themes.cubiclauncher.org/src/Santiagolxx/Yuuki/V1/preview.0f896ae0.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "d0b27450d8ecc1d58d5a25a617c9561e14175140762aafc0d827db141da0280b"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Santiagolxx/Yuuki/V1/preview.0f896ae0.png",
-    "date": "2026-07-24T04:24:55-04:00"
+    "date": "2026-07-24T04:24:55-04:00",
+    "hash": "dba6f30442a604304309e0a2f6a79d4e27231af67a008e1974605200350f71ef"
   },
   {
     "id": "stylesfx-mikunakano",
@@ -3550,12 +3670,14 @@
             "url": "https://themes.cubiclauncher.org/src/StyleSfx/MikuNakano/V1/preview.f3d93919.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "420102a60d2cdeee561cb3c3448f1d3b1c147e06970f78affad3287b136b456f"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/StyleSfx/MikuNakano/V1/preview.f3d93919.png",
-    "date": "2026-09-08T20:18:55-06:00"
+    "date": "2026-09-08T20:18:55-06:00",
+    "hash": "f1086f5c9137c27c6c4e39625b7beab282e8bcd306de6203c83223e18d2147d1"
   },
   {
     "id": "the-unknown-matrix",
@@ -3604,12 +3726,14 @@
             "url": "https://themes.cubiclauncher.org/src/The_Unknown/Matrix/V1/preview.d7d8c6f3.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "b1e77e8b923c17a4f5eeb1bf1bf2270e5b0409bbd5d32a508022b5aae68170e2"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/The_Unknown/Matrix/V1/preview.d7d8c6f3.png",
-    "date": "2026-10-17T22:21:02+01:00"
+    "date": "2026-10-17T22:21:02+01:00",
+    "hash": "ba538876dabebadb40f3754ad859a810394ffca1e404b385f1bfdee64df031ed"
   },
   {
     "id": "toritopablo-mina",
@@ -3662,12 +3786,14 @@
             "url": "https://themes.cubiclauncher.org/src/Toritopablo/Mina/V1/preview.33a85876.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "6aea8a1f56015037eff6e7f9ea2e3c80888523c8e60925568fcdac20a34f3a02"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Toritopablo/Mina/V1/preview.33a85876.png",
-    "date": "2026-09-06T09:44:25-05:00"
+    "date": "2026-09-06T09:44:25-05:00",
+    "hash": "df55c4efd18f6a4afeab2669ffc88190b2daa09c869a675dfe8b6fcd3410ec6b"
   },
   {
     "id": "unr4n-dark-theme",
@@ -3708,12 +3834,14 @@
             "url": "https://themes.cubiclauncher.org/src/Unr4n/Dark Theme/V1/preview.e05db763.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "58726763c8cb73954f0894ad1612bdb12115b58713ce4a43beb5d71f000bf090"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/Unr4n/Dark Theme/V1/preview.e05db763.png",
-    "date": "2026-07-24T02:34:20-04:00"
+    "date": "2026-07-24T02:34:20-04:00",
+    "hash": "abca4093c98f870498480897ee7eda100c036dc6af557735fa61d3b3ec9f20a7"
   },
   {
     "id": "ytzcapibara-itsukinakano",
@@ -3754,12 +3882,14 @@
             "url": "https://themes.cubiclauncher.org/src/YTZCapibara/ItsukiNakano/V1/preview.17c47c21.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "695e752759b79987509bae1ec1d4ae8a43673f32d4d54bd567c6bac92cbb1021"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/YTZCapibara/ItsukiNakano/V1/preview.17c47c21.png",
-    "date": "2026-12-05T09:50:50-05:00"
+    "date": "2026-12-05T09:50:50-05:00",
+    "hash": "2c2530efcc876b1b1c3c4f4d6ce7f688d17822974ff94b1a9d1e947fb2a56a42"
   },
   {
     "id": "holman-arctic-glass",
@@ -3808,12 +3938,14 @@
             "url": "https://themes.cubiclauncher.org/src/holman/Arctic glass/V1/showcase.10f4b3ca.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "f8d6cb8e2eaa23cc711d5a090babf5c7eae8e2f74d2924b62c9eb5707cfadd7c"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/holman/Arctic glass/V1/preview.76a784e1.png",
-    "date": "2026-10-13T17:11:35-05:00"
+    "date": "2026-10-13T17:11:35-05:00",
+    "hash": "c2fd8405591056af9aac46289f064704bbfcd76963d63af64bb591a629864912"
   },
   {
     "id": "holman-bmw-minecraft-snow",
@@ -3854,12 +3986,14 @@
             "url": "https://themes.cubiclauncher.org/src/holman/BMW_Minecraft_Snow/V1/preview.2a92a3f5.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "0bc830819ee04755611417b867fc9b33fd61e068b317801ceae116b90e2255cd"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/holman/BMW_Minecraft_Snow/V1/preview.2a92a3f5.png",
-    "date": "2026-09-06T15:15:12-05:00"
+    "date": "2026-09-06T15:15:12-05:00",
+    "hash": "5c6b9a4771b613dba440517f40348339cad318d9ee49b33a43ea6b0512b768a1"
   },
   {
     "id": "holman-cr7-goat",
@@ -3912,12 +4046,14 @@
             "url": "https://themes.cubiclauncher.org/src/holman/CR7 GOAT/V1/showcase.33fa1c10.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "9c10d8c21548416fd8a4e086890d3a638f68fcd675d064b9effe32677fa0fa1a"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/holman/CR7 GOAT/V1/preview.c3253c17.png",
-    "date": "2026-10-13T18:20:50-05:00"
+    "date": "2026-10-13T18:20:50-05:00",
+    "hash": "8e6a8af8dfc5fb9363313496a99f9290ecc7d95419b1303783313dced3d1df7b"
   },
   {
     "id": "holman-gt3-rs-end",
@@ -3958,12 +4094,14 @@
             "url": "https://themes.cubiclauncher.org/src/holman/GT3_RS_end/V1/preview.ba70b2e8.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "3984c0e96da416f4e0129dd9ff18b2d47f6aad8c2df9630ebc5a046dd1b3fa6d"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/holman/GT3_RS_end/V1/preview.ba70b2e8.png",
-    "date": "2026-09-05T19:25:18-05:00"
+    "date": "2026-09-05T19:25:18-05:00",
+    "hash": "867e1614ae73515e12308c826eae2861252bb3aa28160e43279cb9b55933b80f"
   },
   {
     "id": "holman-gwen",
@@ -4012,12 +4150,14 @@
             "url": "https://themes.cubiclauncher.org/src/holman/Gwen/V1/preview.9f696b6e.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "ac709a4566b27687629f82ef605463d12b58558ea7b820e4ef73668fd20ab933"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/holman/Gwen/V1/preview.9f696b6e.png",
-    "date": "2026-09-06T20:15:20-05:00"
+    "date": "2026-09-06T20:15:20-05:00",
+    "hash": "4c10f825cc4a08fa03a5ce59c08a8e9f68788510666a39cd15af6cd8d7345b4f"
   },
   {
     "id": "holman-happy-birthday",
@@ -4058,12 +4198,14 @@
             "url": "https://themes.cubiclauncher.org/src/holman/Happy_birthday/V1/preview.4eabf93a.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "8167d977067b9f4fe37523e0bf42b108c16199210f2a821b9b3a772d0415ac92"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/holman/Happy_birthday/V1/preview.4eabf93a.png",
-    "date": "2026-09-05T19:31:52-05:00"
+    "date": "2026-09-05T19:31:52-05:00",
+    "hash": "56002e61995d93a8841487b117418b67cb06a8fd0acd2a5704fccab12b34ea09"
   },
   {
     "id": "holman-ios-glass",
@@ -4112,12 +4254,14 @@
             "url": "https://themes.cubiclauncher.org/src/holman/IOS Glass/V1/preview.e8ded440.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "ac1b9fb31b75a5ca145cdb22e13d0693727fafb5bac99ea47fc7812416eb5628"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/holman/IOS Glass/V1/preview.e8ded440.png",
-    "date": "2026-09-10T12:15:13-05:00"
+    "date": "2026-09-10T12:15:13-05:00",
+    "hash": "cef950cfc8fd9b3944566247167fed206196bcf5f53c4eb76dc25cb66c30e482"
   },
   {
     "id": "holman-invincibles",
@@ -4158,12 +4302,14 @@
             "url": "https://themes.cubiclauncher.org/src/holman/Invincibles/V1/preview.b11cc575.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "21da07d9e13787bc277c8697262053e738ab24af1207779eb19b900bddc792e2"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/holman/Invincibles/V1/preview.b11cc575.png",
-    "date": "2026-09-05T19:37:57-05:00"
+    "date": "2026-09-05T19:37:57-05:00",
+    "hash": "de45af26d972f3bf2dc1f16819e9db5efed83aabd95381cca02e20177bd47704"
   },
   {
     "id": "holman-starlight-kitty",
@@ -4204,12 +4350,14 @@
             "url": "https://themes.cubiclauncher.org/src/holman/Starlight_kitty/V1/preview.b3cc6605.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "b891d8a88d04a74727bd6a78e364bd33923077fcde1fa81163d48ec557e00e8f"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/holman/Starlight_kitty/V1/preview.b3cc6605.png",
-    "date": "2026-09-05T18:48:22-05:00"
+    "date": "2026-09-05T18:48:22-05:00",
+    "hash": "c2b0d4121fbe33ca5c7b5c8752e738c638757820f227154e3d1a3c3647f04a33"
   },
   {
     "id": "holman-belle-delfhine",
@@ -4258,12 +4406,14 @@
             "url": "https://themes.cubiclauncher.org/src/holman/belle_delfhine/V1/preview.5e960758.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "f2d493a26b5a459c0fda0e7fb49930a0e07c9e955913e435e47bf85630d69571"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/holman/belle_delfhine/V1/preview.5e960758.png",
-    "date": "2026-09-06T13:27:17-06:00"
+    "date": "2026-09-06T13:27:17-06:00",
+    "hash": "dca3e6fceadbc7788bb1b790a64d3f8002ef8ea1005a81e767c7259661b50172"
   },
   {
     "id": "holman-cachorros-del-end",
@@ -4300,12 +4450,14 @@
             "url": "https://themes.cubiclauncher.org/src/holman/cachorros_del_end/V1/preview.6aa3f5a1.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "093d7e5b619cabdb64709583edd070f5f5efbceb1880428078b52268649c31c4"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/holman/cachorros_del_end/V1/preview.6aa3f5a1.png",
-    "date": "2026-09-05T18:36:57-05:00"
+    "date": "2026-09-05T18:36:57-05:00",
+    "hash": "fe8dcc6612455e9b7ae836c61d0d8ac84906ea466acba0f1497092a1c33271e3"
   },
   {
     "id": "holman-fox",
@@ -4342,12 +4494,14 @@
             "url": "https://themes.cubiclauncher.org/src/holman/fox/V1/preview.c73d4879.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "96ddfae39089aa54ef9eea46c441ef1bb57399f43cdcaa010c1cffd54fd9a454"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/holman/fox/V1/preview.c73d4879.png",
-    "date": "2026-09-05T19:43:51-05:00"
+    "date": "2026-09-05T19:43:51-05:00",
+    "hash": "8ef551ff5f98569539fbf59cbb7b7d458dadd1746923a3400b76e4e5f1d3081e"
   },
   {
     "id": "holman-hollow-knight-silksong",
@@ -4396,12 +4550,14 @@
             "url": "https://themes.cubiclauncher.org/src/holman/hollow_knight_silksong/V1/preview.b6066ac1.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "275984e47af4b687e0a5486096411720eece686d80c759a8e6cc1f24a7a903d0"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/holman/hollow_knight_silksong/V1/preview.b6066ac1.png",
-    "date": "2026-09-06T13:16:50-06:00"
+    "date": "2026-09-06T13:16:50-06:00",
+    "hash": "37961f9f780903646f8e4e9d2d7921570107c326685037101ba0f1a489fe2807"
   },
   {
     "id": "holman-interstellar",
@@ -4446,12 +4602,14 @@
             "url": "https://themes.cubiclauncher.org/src/holman/interstellar/V1/showcase.8306abc8.gif"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "c18cb480d5c20ea1eecac69ca0f3e21afa810a1ef2f0a284f60051ebd036ac3e"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/holman/interstellar/V1/preview.fca02bc7.png",
-    "date": "2026-09-06T15:43:01-05:00"
+    "date": "2026-09-06T15:43:01-05:00",
+    "hash": "309d3cecca31510bfc3a3ad1236fd6b77f4b2b2f961e8c034523694736f4b25d"
   },
   {
     "id": "holman-sweetie-fox",
@@ -4492,12 +4650,14 @@
             "url": "https://themes.cubiclauncher.org/src/holman/sweetie_fox/V1/preview.289e8dd5.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "60b92645c68b05f8d4cc8dadb49729553856b8b64040b85cc8fb619e1b9a214b"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/holman/sweetie_fox/V1/preview.289e8dd5.png",
-    "date": "2026-09-05T18:42:53-05:00"
+    "date": "2026-09-05T18:42:53-05:00",
+    "hash": "9bfb21fb99fffbacfdec4912f29d7742d259d90251848863d460c8c0c4703d49"
   },
   {
     "id": "holman-tatsumaki",
@@ -4546,12 +4706,14 @@
             "url": "https://themes.cubiclauncher.org/src/holman/tatsumaki/V1/preview.67cdc8d6.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "d42777aed5a52185850e1231e1632543d5b6ef26af7ff64b47de762fa30859e6"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/holman/tatsumaki/V1/preview.67cdc8d6.png",
-    "date": "2026-09-06T15:33:12-05:00"
+    "date": "2026-09-06T15:33:12-05:00",
+    "hash": "b0491ef6cdc36ba813ca81b3ad14d70742187b1678533589ae38234111213e15"
   },
   {
     "id": "kittyhos-kitty",
@@ -4596,12 +4758,14 @@
             "url": "https://themes.cubiclauncher.org/src/kittyhos/kitty/V1/preview.52d66ec4.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "fb8ee3fae47ab980b02693aab18a6809690d32026984187463476c32ffb23d5d"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/kittyhos/kitty/V1/preview.52d66ec4.png",
-    "date": "2026-07-24T02:34:20-04:00"
+    "date": "2026-07-24T02:34:20-04:00",
+    "hash": "ec1106f85c46a473198b2c0cd7d210777e9b28281efc5106c2d293d6c891ddcf"
   },
   {
     "id": "kittyhos-lucky",
@@ -4638,12 +4802,14 @@
             "url": "https://themes.cubiclauncher.org/src/kittyhos/lucky/V1/preview.6e66daae.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "5a6f4ddbabfc9b1e431dc4e291ae10466322c91ecfa7e9c29ff31ed86740ca9a"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/kittyhos/lucky/V1/preview.6e66daae.png",
-    "date": "2026-07-25T21:41:57-06:00"
+    "date": "2026-07-25T21:41:57-06:00",
+    "hash": "ab00a234b5c5c2a7191374c64888a9954d0f8f1f926b584c60c4c5cefdf23830"
   },
   {
     "id": "skypegg-frostline",
@@ -4684,12 +4850,14 @@
             "url": "https://themes.cubiclauncher.org/src/skypegg/Frostline/V1/preview.80efbed2.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "b48d86ff7950df6b54c8fe23e76d9d1abb554ad15b808ff9e478a6a813d6356d"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/skypegg/Frostline/V1/preview.80efbed2.png",
-    "date": "2026-12-13T18:20:25Z"
+    "date": "2026-12-13T18:20:25Z",
+    "hash": "ef69b7a1a6b2ab2ef969c74b1a3a13d778573c132c4d0fe5d4a4e90827a0cea1"
   },
   {
     "id": "skypegg-marginalia",
@@ -4726,12 +4894,14 @@
             "url": "https://themes.cubiclauncher.org/src/skypegg/Marginalia/V1/preview.ae8b9c32.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "075cb7a476ca6bdecb5b70780e8f0a2a99cd0d7fad6163b14af513249f2b9fc6"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/skypegg/Marginalia/V1/preview.ae8b9c32.png",
-    "date": "2026-11-06T22:42:11-06:00"
+    "date": "2026-11-06T22:42:11-06:00",
+    "hash": "5547968344db838ff94936a9c4c239cf5b095e661c4d4f762ea67883ac4e81dc"
   },
   {
     "id": "skypegg-meadow-daylight",
@@ -4772,12 +4942,14 @@
             "url": "https://themes.cubiclauncher.org/src/skypegg/Meadow_Daylight/V1/preview.51e35813.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "98800b6d4dd9b11b25792693b49de95b8abda2b359a82972783ad5e1ab852e7e"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/skypegg/Meadow_Daylight/V1/preview.51e35813.png",
-    "date": "2026-12-13T00:53:23Z"
+    "date": "2026-12-13T00:53:23Z",
+    "hash": "f8a0cb9784cae542a91ba50411425a28da03ce341971918c9f0f3192bb2e083f"
   },
   {
     "id": "skypegg-ribbon",
@@ -4818,12 +4990,14 @@
             "url": "https://themes.cubiclauncher.org/src/skypegg/Ribbon/V1/preview.7b6d3930.png"
           }
         ],
-        "injectsCss": true
+        "injectsCss": true,
+        "hash": "e76687d9741499bc4131e13a48930c01cc801f975c1b8016c875d994782dc2c2"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/skypegg/Ribbon/V1/preview.7b6d3930.png",
-    "date": "2026-12-13T05:28:38Z"
+    "date": "2026-12-13T05:28:38Z",
+    "hash": "cf56b90a53c531cddb4179219b18653c14a8b7295bd2fbb0e9cee636035315ea"
   },
   {
     "id": "skypegg-subaru",
@@ -4860,12 +5034,14 @@
             "url": "https://themes.cubiclauncher.org/src/skypegg/Subaru/V1/preview.668caa46.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "fe687a0fb67bbf4af2872e5862ecd01be2839ff79ce6076d1765c78d19544e2b"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/skypegg/Subaru/V1/preview.668caa46.png",
-    "date": "2026-11-07T13:42:08-06:00"
+    "date": "2026-11-07T13:42:08-06:00",
+    "hash": "2d69d99288ea65e8a50511cf88f740ce98890ef85df618543e21348680857726"
   },
   {
     "id": "skypegg-tsukasa",
@@ -4902,12 +5078,14 @@
             "url": "https://themes.cubiclauncher.org/src/skypegg/Tsukasa/V1/preview.5833d79d.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "7b259adf9023b9262e399709bf62859412ad68d26b255feeb02de2086d4631df"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/skypegg/Tsukasa/V1/preview.5833d79d.png",
-    "date": "2026-11-06T22:58:25-06:00"
+    "date": "2026-11-06T22:58:25-06:00",
+    "hash": "905067e5dc0edfdcd25988a96217c354257c3b107c5769085ee9cd76c6d3352d"
   },
   {
     "id": "villas208-deadpool",
@@ -4948,11 +5126,13 @@
             "url": "https://themes.cubiclauncher.org/src/villas208/Deadpool/V1/preview.3ad87439.png"
           }
         ],
-        "injectsCss": false
+        "injectsCss": false,
+        "hash": "7dfcd91782d66f766cb27508ead1c84b896228be49b7837cdf25f8cae54481da"
       }
     ],
     "latestVersion": "V1",
     "previewUrl": "https://themes.cubiclauncher.org/src/villas208/Deadpool/V1/preview.3ad87439.png",
-    "date": "2026-11-10T22:05:50-06:00"
+    "date": "2026-11-10T22:05:50-06:00",
+    "hash": "c796366fab8f695929fea4ee4a6551f0e9b51aa1177bbd4591a33ec139c5807b"
   }
 ]

@@ -8,6 +8,7 @@ import { execSync, spawnSync } from "node:child_process";
 import { get } from "node:https";
 import {
   buildThemeRegistry,
+  computeCatalogHashes,
   findBase,
   getDependentVersionDirs,
   normalizeExtends,
@@ -521,6 +522,11 @@ for (const theme of themes) {
   const latest = theme.versions?.[0];
   if (latest?.previewUrl) theme.previewUrl = latest.previewUrl;
 }
+
+// Phase 4b: Compute deterministic content hashes
+
+computeCatalogHashes(themes, { registry, repoRoot: ROOT });
+console.log(`  ✓ Hashes computed for ${themes.length} themes`);
 
 // Phase 5: Write themes.json
 

@@ -79,6 +79,33 @@ el catálogo se genera con `verified: false`.
 Agregar o quitar únicamente este flag actualiza el catálogo sin regenerar
 previews ni subir o eliminar assets en R2.
 
+## Hash de identificación
+
+`themes.json` incluye un campo `hash` por cada versión y por cada tema. Es
+generado automáticamente por el CI y se recalcula cuando cambia cualquier
+archivo del tema.
+
+- Formato: SHA-256 completo, 64 caracteres hex.
+- **Unicidad**: el hash incluye el tipo (`version` o `theme`) y la ruta del
+  tema/versión, además del contenido. Dos temas o versiones con contenido
+  idéntico no comparten hash, y renombrar o mover un tema también lo actualiza.
+- **Hash de versión**: cubre todos los archivos de la versión excepto
+  `preview.png` (texto por contenido y binarios por su hash R2) y su identidad
+  (`dirPath`). Si la versión usa `extends`, también incluye el identificador y el
+  hash efectivo de su tema base, por lo que hereda sus cambios.
+- **Hash de tema**: cubre su identidad (`dirPath`), los archivos a nivel de tema
+  (`theme.md`, `vflag.txt`, etc.) y el hash de su versión más reciente.
+- La preview autogenerada no afecta el hash, pero `Showcase.png`, fuentes,
+  iconos, `Inject.css`, fondo y changelog sí.
+
+Para recalcularlo localmente sin credenciales de R2:
+
+```bash
+npm run hash
+# o verificar que esté al día:
+node scripts/update-theme-hashes.mjs --check
+```
+
 ## ¿Cómo agregar solo un `Showcase.png` a un theme existente?
 
 1. Agregá `Showcase.png` a `src/Author/Theme/V1/Showcase.png`.

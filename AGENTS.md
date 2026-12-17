@@ -86,4 +86,7 @@ Claves duplicadas entre secciones generan colisión y se sobrescriben (con warni
   de 8 niveles, incluso en hijos que no cambiaron en el PR.
 - El CI (`.github/workflows`) detecta versiones cambiadas, genera previews con
   `generate.js --dirs`, sube binarios a R2 y actualiza `themes.json`.
+- `themes.json` incluye `hash` por versión y por tema, generado por el CI
+  (`scripts/upload-assets.mjs`). No lo edites a mano; para recalcularlo localmente
+  usá `npm run hash` (`scripts/update-theme-hashes.mjs`).
 - Los binarios **no se commitean** (van a R2); el repo solo tiene texto.
