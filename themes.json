@@ -1948,996 +1948,996 @@
     "hash": "064f2d72be77b1ddea9f7178f524f783f8fac5f9e7ae05f495e1313dec2df0de"
   },
   {
-    "id": "notstaff-aquablush",
-    "slug": "notstaff-aquablush",
+    "id": "staff6773-aquablush",
+    "slug": "staff6773-aquablush",
     "name": "Aqua Blush",
-    "author": "Notstaff",
+    "author": "staFF6773",
     "tags": [],
-    "dirPath": "src/Notstaff/AquaBlush",
+    "dirPath": "src/staFF6773/AquaBlush",
     "description": "# Aqua Blush\n\nUn tema de CubicLauncher bonito y minimalista, inspirado en suaves tonos azul aguamarina, rosa palo y blanco luminoso. Cuenta con un fondo de anime nítido, paneles de cristal translúcidos, elementos redondeados y una interfaz limpia, diseñada para resultar agradable y fácil de leer.",
     "verified": true,
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/AquaBlush/V1/preview.dcc887cf.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/AquaBlush/V1/preview.dcc887cf.png",
         "showcaseUrl": null,
-        "dirPath": "src/Notstaff/AquaBlush/V1",
+        "dirPath": "src/staFF6773/AquaBlush/V1",
         "date": "2026-09-05T06:36:28-06:00",
         "changelog": null,
         "files": [
           {
             "name": "Definition.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/AquaBlush/V1/Definition.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/AquaBlush/V1/Definition.toml"
           },
           {
             "name": "Inject.css",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/AquaBlush/V1/Inject.css"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/AquaBlush/V1/Inject.css"
           },
           {
             "name": "Meta.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/AquaBlush/V1/Meta.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/AquaBlush/V1/Meta.toml"
           },
           {
             "name": "background.webp",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/AquaBlush/V1/background.03a24e0e.webp"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/AquaBlush/V1/background.03a24e0e.webp"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/AquaBlush/V1/preview.dcc887cf.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/AquaBlush/V1/preview.dcc887cf.png"
           }
         ],
         "injectsCss": true,
-        "hash": "eb546ae10611efb4003b34828bdbd8c402ff2406bbaeaa4fd84e35c6c71ce3c8"
+        "hash": "95c2dd375cf038c167677c8b5692221e0f5647fe13c40121c16d3518915fcc29"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/AquaBlush/V1/preview.dcc887cf.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/AquaBlush/V1/preview.dcc887cf.png",
     "date": "2026-09-05T06:36:28-06:00",
-    "hash": "4d682555d20ee11778cf73f149c747178ba2295a14d28fba4448b03d5cc1d3bb"
+    "hash": "6e1977cf2dd3050c2a9d21a7497d74268705c997ccc4a07017d1e3c83815764d"
   },
   {
-    "id": "notstaff-blur",
-    "slug": "notstaff-blur",
+    "id": "staff6773-blur",
+    "slug": "staff6773-blur",
     "name": "blur",
-    "author": "notstaff",
+    "author": "staFF6773",
     "tags": [],
-    "dirPath": "src/Notstaff/Blur",
+    "dirPath": "src/staFF6773/Blur",
     "description": null,
     "verified": true,
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Blur/V1/preview.2817af50.png",
-        "showcaseUrl": "https://themes.cubiclauncher.org/src/Notstaff/Blur/V1/Showcase.a369462b.png",
-        "dirPath": "src/Notstaff/Blur/V1",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Blur/V1/preview.2817af50.png",
+        "showcaseUrl": "https://themes.cubiclauncher.org/src/staFF6773/Blur/V1/Showcase.a369462b.png",
+        "dirPath": "src/staFF6773/Blur/V1",
         "date": "2026-07-24T03:40:25-04:00",
         "changelog": null,
         "files": [
           {
             "name": "Definition.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Blur/V1/Definition.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Blur/V1/Definition.toml"
           },
           {
             "name": "Meta.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Blur/V1/Meta.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Blur/V1/Meta.toml"
           },
           {
             "name": "Showcase.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Blur/V1/Showcase.a369462b.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Blur/V1/Showcase.a369462b.png"
           },
           {
             "name": "bg.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Blur/V1/bg.6f770919.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Blur/V1/bg.6f770919.png"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Blur/V1/preview.2817af50.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Blur/V1/preview.2817af50.png"
           }
         ],
         "injectsCss": false,
-        "hash": "aecd7e4630eb8826f51a80c80276967f3db1a254ad9eb28d97c22e04c2ef732b"
+        "hash": "2fe586a04081d85a03fc875d2de4090f460c592ea786ca35b7f5a850e2c3972c"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Blur/V1/preview.2817af50.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Blur/V1/preview.2817af50.png",
     "date": "2026-07-24T03:40:25-04:00",
-    "hash": "9f8fd947c85ea31003a4952e1fa4259cea699939b9d90b757373c7795a7c7de2"
+    "hash": "8e723fe110f9a15c8f5c58599ef74570ed27195c8c2c1579546abfd4fb82d6c1"
   },
   {
-    "id": "notstaff-bunnygirl",
-    "slug": "notstaff-bunnygirl",
+    "id": "staff6773-bunnygirl",
+    "slug": "staff6773-bunnygirl",
     "name": "Bunny Girl",
-    "author": "Notstaff",
+    "author": "staFF6773",
     "tags": [],
-    "dirPath": "src/Notstaff/BunnyGirl",
+    "dirPath": "src/staFF6773/BunnyGirl",
     "description": "# BunnyGirl\n\nUn tema minimalista en oliva y crema, con fondos suaves y detalles delicados.",
     "verified": true,
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/BunnyGirl/V1/preview.c02e8d92.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/BunnyGirl/V1/preview.c02e8d92.png",
         "showcaseUrl": null,
-        "dirPath": "src/Notstaff/BunnyGirl/V1",
+        "dirPath": "src/staFF6773/BunnyGirl/V1",
         "date": "2026-09-09T00:29:37-06:00",
         "changelog": null,
         "files": [
           {
             "name": "Definition.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/BunnyGirl/V1/Definition.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/BunnyGirl/V1/Definition.toml"
           },
           {
             "name": "Inject.css",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/BunnyGirl/V1/Inject.css"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/BunnyGirl/V1/Inject.css"
           },
           {
             "name": "Meta.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/BunnyGirl/V1/Meta.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/BunnyGirl/V1/Meta.toml"
           },
           {
             "name": "bg.webp",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/BunnyGirl/V1/bg.0fcec66e.webp"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/BunnyGirl/V1/bg.0fcec66e.webp"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/BunnyGirl/V1/preview.c02e8d92.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/BunnyGirl/V1/preview.c02e8d92.png"
           }
         ],
         "injectsCss": true,
-        "hash": "9cdc7eaed9d367b477d1dd23a9badacbcc2776e9693399a6c72a355cdb634df1"
+        "hash": "86da5faef4996f431bf11547a1c2811db09494283763387f21e1b85431ade48a"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/BunnyGirl/V1/preview.c02e8d92.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/BunnyGirl/V1/preview.c02e8d92.png",
     "date": "2026-09-09T00:29:37-06:00",
-    "hash": "9213945f4307181f05708ac96ba84889055bce7951ce21a0334450d40757a3bd"
+    "hash": "ff2b62630f7d0c5746b2dc5961000cf253353a738dedc18b399d4bffadb177e8"
   },
   {
-    "id": "notstaff-cieloeterno",
-    "slug": "notstaff-cieloeterno",
+    "id": "staff6773-cieloeterno",
+    "slug": "staff6773-cieloeterno",
     "name": "Cielo Eterno",
-    "author": "Notstaff",
+    "author": "staFF6773",
     "tags": [],
-    "dirPath": "src/Notstaff/CieloEterno",
+    "dirPath": "src/staFF6773/CieloEterno",
     "description": "# Cielo Eterno\n\nTema limpio y oscuro para CubicLauncher inspirado en el retrato etéreo de alas blancas. La paleta toma el negro azulado del fondo, la plata del plumaje y el azul helado de la luz.\n\n## Características\n\n- **Fondo nítido:** el wallpaper se muestra sin desenfoque; solo se atenúa lo justo para que el texto claro mantenga contraste sobre las alas.\n- **Paleta corta:** negro azulado, dos grises fríos y un único acento azul pálido. El carmesí queda reservado para errores.\n- **Superficies limpias:** hairlines de 1 px en azul pizarra, radios de 10 px, sombras negras y sin degradados.\n- **Detalles:** títulos en serif del sistema para acompañar la caligrafía de la imagen, scrollbar fina y foco con anillo azul.\n\n## Notas\n\nNo incluye fuentes ni CSS propio: todo se resuelve con variables de `Definition.toml`. El fondo se guardó en WebP para mantener el peso bajo sin perder detalle.\n\n## Créditos\n\n- **Fondo:** arte de la canción «Cielo Eterno» de **DannyLux** y **Jasiel Nuñez**.\n- La imagen pertenece a sus autores; este tema solo la usa como fondo, sin fines comerciales.\n- El resto del tema (paleta, variables y archivos) es trabajo propio.\n",
     "verified": true,
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/CieloEterno/V1/preview.1bf63aa4.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/CieloEterno/V1/preview.1bf63aa4.png",
         "showcaseUrl": null,
-        "dirPath": "src/Notstaff/CieloEterno/V1",
+        "dirPath": "src/staFF6773/CieloEterno/V1",
         "date": "2026-11-09T18:05:17-06:00",
         "changelog": null,
         "files": [
           {
             "name": "CREDITS.txt",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/CieloEterno/V1/CREDITS.txt"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/CieloEterno/V1/CREDITS.txt"
           },
           {
             "name": "Definition.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/CieloEterno/V1/Definition.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/CieloEterno/V1/Definition.toml"
           },
           {
             "name": "Meta.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/CieloEterno/V1/Meta.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/CieloEterno/V1/Meta.toml"
           },
           {
             "name": "bg.webp",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/CieloEterno/V1/bg.0152c15d.webp"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/CieloEterno/V1/bg.0152c15d.webp"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/CieloEterno/V1/preview.1bf63aa4.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/CieloEterno/V1/preview.1bf63aa4.png"
           }
         ],
         "injectsCss": false,
-        "hash": "4ba5b608e9ad40ea5be0b794fa6dbf5df30ff3e38858f82123bff1a57eceee11"
+        "hash": "c09b5ecde9d55762c9f09a600eeefc0b5f901c6f6d76f6b0a90e042e86ec8d4c"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/CieloEterno/V1/preview.1bf63aa4.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/CieloEterno/V1/preview.1bf63aa4.png",
     "date": "2026-11-09T18:05:17-06:00",
-    "hash": "473b432453899318864ba126a2060f8798fdda9af715e72442503d752abfb240"
+    "hash": "9d82e7ad23e5a3a6e325463f868c96cef4b59c3ca3ff020fbfcf0785fbc24ce7"
   },
   {
-    "id": "notstaff-clang",
-    "slug": "notstaff-clang",
+    "id": "staff6773-clang",
+    "slug": "staff6773-clang",
     "name": "Clang",
-    "author": "Notstaff",
+    "author": "staFF6773",
     "tags": [],
-    "dirPath": "src/Notstaff/Clang",
+    "dirPath": "src/staFF6773/Clang",
     "description": "# Clang\n\nUn tema oscuro y acogedor con acentos teal, inspirado en una estética cálida y nostálgica. Los colores están extraídos del arte de fondo, creando una experiencia visual coherente y envolvente.\n\n## Características\n\n- **Paleta extraída del fondo:** Colores que armonizan perfectamente con la imagen de fondo\n- **Acento teal suave:** Detalles en tonos teal que guían la atención sin ser agresivos\n- **Animaciones sutiles:** Transiciones suaves y efectos de glow en elementos interactivos\n- **Scrollbar personalizada:** Scrollbar delgada y elegante en tonos teal\n- **Modales animados:** Transición de entrada suave para ventanas modales\n- **V2 con Inject.css:** Usa el nuevo sistema de inyección CSS para personalización avanzada\n",
     "verified": true,
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Clang/V1/preview.124cd8e8.png",
-        "showcaseUrl": "https://themes.cubiclauncher.org/src/Notstaff/Clang/V1/Showcase.3d59426e.png",
-        "dirPath": "src/Notstaff/Clang/V1",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Clang/V1/preview.124cd8e8.png",
+        "showcaseUrl": "https://themes.cubiclauncher.org/src/staFF6773/Clang/V1/Showcase.3d59426e.png",
+        "dirPath": "src/staFF6773/Clang/V1",
         "date": "2026-07-24T00:00:59-04:00",
         "changelog": "# V2\n\n- Migración completa a sistema V2 (Meta.toml + Definition.toml + Inject.css)\n- Paleta de colores extraída del arte de fondo\n- Animaciones sutiles con Inject.css\n- Scrollbar personalizada\n- Transiciones suaves en elementos interactivos\n- Efecto de glow en elementos con acento\n",
         "files": [
           {
             "name": "Definition.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Clang/V1/Definition.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Clang/V1/Definition.toml"
           },
           {
             "name": "Inject.css",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Clang/V1/Inject.css"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Clang/V1/Inject.css"
           },
           {
             "name": "Meta.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Clang/V1/Meta.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Clang/V1/Meta.toml"
           },
           {
             "name": "changelog.md",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Clang/V1/changelog.md"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Clang/V1/changelog.md"
           },
           {
             "name": "Showcase.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Clang/V1/Showcase.3d59426e.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Clang/V1/Showcase.3d59426e.png"
           },
           {
             "name": "bg.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Clang/V1/bg.8f9c094b.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Clang/V1/bg.8f9c094b.png"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Clang/V1/preview.124cd8e8.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Clang/V1/preview.124cd8e8.png"
           }
         ],
         "injectsCss": true,
-        "hash": "170177d70ed8a6cbaf6af62f74567fd561e43081f21b8db32d6c69a3fc33e4d4"
+        "hash": "600cd9025e7e9f586433ab3e6033c6806320f1549ed7ccd53926a4202fe6b8e1"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Clang/V1/preview.124cd8e8.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Clang/V1/preview.124cd8e8.png",
     "date": "2026-07-24T00:00:59-04:00",
-    "hash": "296573013f246e17a8ddd8ac11a056e0c0ea4a5ad802b7413989f0a40fb9a803"
+    "hash": "1ff75a3ff9de8f6993752efc56a02ba762c3884d2f3fc43b995db30d381c7865"
   },
   {
-    "id": "notstaff-inkwitch",
-    "slug": "notstaff-inkwitch",
+    "id": "staff6773-inkwitch",
+    "slug": "staff6773-inkwitch",
     "name": "Ink Witch",
     "author": "staFF6773",
     "tags": [],
-    "dirPath": "src/Notstaff/InkWitch",
+    "dirPath": "src/staFF6773/InkWitch",
     "description": "# Ink Witch\n\nUn tema de manga oscuro en blanco, negro y gris carbón. Títulos condensados, bordes finos y controles inspirados en viñetas, con el wallpaper original visible y sin desenfoque. La instancia seleccionada se marca con una línea clara y un fondo gris discreto.\n\nIncluye la fuente Oswald en WOFF2, sin descargas al usar el tema. Mantiene los iconos originales del launcher y no modifica la posición de los botones de la sidebar.\n\nImporta el `.cbth` desde Temas y selecciona **Ink Witch**. Habilita el CSS personalizado si tu versión lo solicita.\n\nTema: staFF6773. Wallpaper aportado por el usuario. Fuente: [Oswald, Google Fonts](https://github.com/google/fonts/tree/main/ofl/oswald), licencia SIL Open Font License incluida en `fonts/OFL.txt`.\n",
     "verified": true,
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/InkWitch/V1/preview.8434ee87.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/InkWitch/V1/preview.8434ee87.png",
         "showcaseUrl": null,
-        "dirPath": "src/Notstaff/InkWitch/V1",
+        "dirPath": "src/staFF6773/InkWitch/V1",
         "date": "2026-09-19T12:55:03-06:00",
         "changelog": null,
         "files": [
           {
             "name": "Definition.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/InkWitch/V1/Definition.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/InkWitch/V1/Definition.toml"
           },
           {
             "name": "Inject.css",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/InkWitch/V1/Inject.css"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/InkWitch/V1/Inject.css"
           },
           {
             "name": "Meta.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/InkWitch/V1/Meta.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/InkWitch/V1/Meta.toml"
           },
           {
             "name": "fonts/OFL.txt",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/InkWitch/V1/fonts/OFL.txt"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/InkWitch/V1/fonts/OFL.txt"
           },
           {
             "name": "bg.jpg",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/InkWitch/V1/bg.059080bd.jpg"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/InkWitch/V1/bg.059080bd.jpg"
           },
           {
             "name": "fonts/Oswald.woff2",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/InkWitch/V1/fonts/Oswald.e22a0139.woff2"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/InkWitch/V1/fonts/Oswald.e22a0139.woff2"
           },
           {
             "name": "preview.svg",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/InkWitch/V1/preview.750713f0.svg"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/InkWitch/V1/preview.750713f0.svg"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/InkWitch/V1/preview.8434ee87.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/InkWitch/V1/preview.8434ee87.png"
           }
         ],
         "injectsCss": true,
-        "hash": "c2dbdee385953cfb014b124d837bb4c41975870874749f117a7a79146711170d"
+        "hash": "4af0009c527b3c10d73d9f1a27430ae757b77e3ff2b090fb1d9398fec0710191"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/InkWitch/V1/preview.8434ee87.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/InkWitch/V1/preview.8434ee87.png",
     "date": "2026-09-19T12:55:03-06:00",
-    "hash": "74e515064c372ee5202770be0521fe8092fc595957346ec1937c71f77820ab78"
+    "hash": "ae3bd68c5be63edc1269a0ebdeecabe8e1dc9331f5d9de5af5a4f06871ab5415"
   },
   {
-    "id": "notstaff-islakeepsake",
-    "slug": "notstaff-islakeepsake",
+    "id": "staff6773-islakeepsake",
+    "slug": "staff6773-islakeepsake",
     "name": "Isla Keepsake",
     "author": "staFF6773",
     "tags": [],
-    "dirPath": "src/Notstaff/IslaKeepsake",
+    "dirPath": "src/staFF6773/IslaKeepsake",
     "description": "# Isla Keepsake\n\nUna página de recuerdos junto a Isla. La navegación flota a la derecha, dejando el rostro más despejado a la izquierda. Papel rosado, acentos ciruela, títulos serif y pequeñas tarjetas con esquinas asimétricas dan al launcher una composición delicada.\n\nIncluye las fuentes Lora y Manrope en WOFF2 y el wallpaper original. Sin desenfoques, partículas ni animaciones añadidas. Las vistas de contenido mantienen sus controles y los iconos oficiales.\n\nVersión 1.0.0: cabecera y detalles con fondos uniformes, bordes nítidos y sin sombras difusas. Las opciones de detalles permanecen visibles, con desplazamiento si falta espacio, y cuentan con iconos sobre pequeñas superficies rosadas.\n\nVersión 1.1.0: Arrglar el fondo que no cargaba.\n\nImporta el `.cbth` en Temas, selecciona **Isla Keepsake** y habilita el CSS personalizado si tu versión lo solicita. La navegación queda a la derecha tanto expandida como compacta.\n\nTema: staFF6773. Wallpaper aportado por el usuario. Lora y Manrope: Google Fonts, licencias SIL Open Font License incluidas en `fonts/`.\n",
     "verified": true,
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/IslaKeepsake/V1/preview.8ec439b2.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/IslaKeepsake/V1/preview.8ec439b2.png",
         "showcaseUrl": null,
-        "dirPath": "src/Notstaff/IslaKeepsake/V1",
+        "dirPath": "src/staFF6773/IslaKeepsake/V1",
         "date": "2026-09-20T18:15:26-06:00",
         "changelog": null,
         "files": [
           {
             "name": "Definition.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/IslaKeepsake/V1/Definition.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/IslaKeepsake/V1/Definition.toml"
           },
           {
             "name": "Inject.css",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/IslaKeepsake/V1/Inject.css"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/IslaKeepsake/V1/Inject.css"
           },
           {
             "name": "Meta.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/IslaKeepsake/V1/Meta.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/IslaKeepsake/V1/Meta.toml"
           },
           {
             "name": "fonts/Lora-OFL.txt",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/IslaKeepsake/V1/fonts/Lora-OFL.txt"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/IslaKeepsake/V1/fonts/Lora-OFL.txt"
           },
           {
             "name": "fonts/Manrope-OFL.txt",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/IslaKeepsake/V1/fonts/Manrope-OFL.txt"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/IslaKeepsake/V1/fonts/Manrope-OFL.txt"
           },
           {
             "name": "bg.jpg",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/IslaKeepsake/V1/bg.6891f166.jpg"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/IslaKeepsake/V1/bg.6891f166.jpg"
           },
           {
             "name": "fonts/Lora.woff2",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/IslaKeepsake/V1/fonts/Lora.6918f101.woff2"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/IslaKeepsake/V1/fonts/Lora.6918f101.woff2"
           },
           {
             "name": "fonts/Manrope.woff2",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/IslaKeepsake/V1/fonts/Manrope.6dcd1eff.woff2"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/IslaKeepsake/V1/fonts/Manrope.6dcd1eff.woff2"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/IslaKeepsake/V1/preview.8ec439b2.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/IslaKeepsake/V1/preview.8ec439b2.png"
           },
           {
             "name": "preview.svg",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/IslaKeepsake/V1/preview.e36a9cee.svg"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/IslaKeepsake/V1/preview.e36a9cee.svg"
           }
         ],
         "injectsCss": true,
-        "hash": "24c80b83371cf14477bf126fee857234ed326b0758f2e31a1fd5af83a9dc2a2d"
+        "hash": "2aeb199bbd8bf6a62b583bca8d3d50f1ff2c45d5683407314e2cf05efb3ef875"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/IslaKeepsake/V1/preview.8ec439b2.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/IslaKeepsake/V1/preview.8ec439b2.png",
     "date": "2026-09-20T18:15:26-06:00",
-    "hash": "bb13a46f42a64ce5d1c91146e567b119359d222e1c4ff14adb3c262836339fae"
+    "hash": "357ea8aeb198777a39fa9d9f9a107ee1f2aefba25bd804a7b519d173b6a442b9"
   },
   {
-    "id": "notstaff-lain-theme",
-    "slug": "notstaff-lain-theme",
+    "id": "staff6773-lain-theme",
+    "slug": "staff6773-lain-theme",
     "name": "Lain Theme",
-    "author": "notstaff",
+    "author": "staFF6773",
     "tags": [],
-    "dirPath": "src/Notstaff/Lain Theme",
+    "dirPath": "src/staFF6773/Lain Theme",
     "description": "A Lain Theme",
     "verified": true,
     "versions": [
       {
         "version": "V2",
-        "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Lain Theme/V2/preview.dd5b69e8.png",
-        "showcaseUrl": "https://themes.cubiclauncher.org/src/Notstaff/Lain Theme/V2/Showcase.e341be4f.png",
-        "dirPath": "src/Notstaff/Lain Theme/V2",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V2/preview.dd5b69e8.png",
+        "showcaseUrl": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V2/Showcase.e341be4f.png",
+        "dirPath": "src/staFF6773/Lain Theme/V2",
         "date": "2026-07-24T00:00:59-04:00",
         "changelog": "# Migracion a Themes V2\n",
         "files": [
           {
             "name": "Definition.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Lain Theme/V2/Definition.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Lain Theme/V2/Definition.toml"
           },
           {
             "name": "Fonts/OFL.txt",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Lain Theme/V2/Fonts/OFL.txt"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Lain Theme/V2/Fonts/OFL.txt"
           },
           {
             "name": "Inject.css",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Lain Theme/V2/Inject.css"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Lain Theme/V2/Inject.css"
           },
           {
             "name": "Meta.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Lain Theme/V2/Meta.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Lain Theme/V2/Meta.toml"
           },
           {
             "name": "changelog.md",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Lain Theme/V2/changelog.md"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Lain Theme/V2/changelog.md"
           },
           {
             "name": "Fonts/Syne.ttf",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Lain Theme/V2/Fonts/Syne.ee2de91f.ttf"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V2/Fonts/Syne.ee2de91f.ttf"
           },
           {
             "name": "Showcase.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Lain Theme/V2/Showcase.e341be4f.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V2/Showcase.e341be4f.png"
           },
           {
             "name": "bg.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Lain Theme/V2/bg.6bb4fd66.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V2/bg.6bb4fd66.png"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Lain Theme/V2/preview.dd5b69e8.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V2/preview.dd5b69e8.png"
           }
         ],
         "injectsCss": true,
-        "hash": "4035ff42d1975d88e6defe2a73abdc789c90433a6c8c87930318bd7c854e71fd"
+        "hash": "dfeddbd1e7b27235fad854b2a8e866b0d18dc2f60932664e9ee89f70f28f8288"
       },
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Lain Theme/V1/preview.69a643e4.png",
-        "showcaseUrl": "https://themes.cubiclauncher.org/src/Notstaff/Lain Theme/V1/Showcase.98ebf4c1.png",
-        "dirPath": "src/Notstaff/Lain Theme/V1",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V1/preview.69a643e4.png",
+        "showcaseUrl": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V1/Showcase.98ebf4c1.png",
+        "dirPath": "src/staFF6773/Lain Theme/V1",
         "date": "2026-07-24T02:34:20-04:00",
         "changelog": null,
         "files": [
           {
             "name": "Definition.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Lain Theme/V1/Definition.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Lain Theme/V1/Definition.toml"
           },
           {
             "name": "Meta.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Lain Theme/V1/Meta.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Lain Theme/V1/Meta.toml"
           },
           {
             "name": "OFL.txt",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Lain Theme/V1/OFL.txt"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Lain Theme/V1/OFL.txt"
           },
           {
             "name": "Showcase.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Lain Theme/V1/Showcase.98ebf4c1.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V1/Showcase.98ebf4c1.png"
           },
           {
             "name": "Syne.ttf",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Lain Theme/V1/Syne.ee2de91f.ttf"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V1/Syne.ee2de91f.ttf"
           },
           {
             "name": "bg.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Lain Theme/V1/bg.6bb4fd66.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V1/bg.6bb4fd66.png"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Lain Theme/V1/preview.69a643e4.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V1/preview.69a643e4.png"
           }
         ],
         "injectsCss": false,
-        "hash": "3dea95a15739ca1b5cf0a745ba71e8e5a62bb717db4280c352f0d24319d180d7"
+        "hash": "1cd85915be097952f6d135741d75824f0fef41fdf80965061a4468cb78408c73"
       }
     ],
     "latestVersion": "V2",
-    "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Lain Theme/V2/preview.dd5b69e8.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V2/preview.dd5b69e8.png",
     "date": "2026-07-24T00:00:59-04:00",
-    "hash": "4b3eadf63d100c33bcbded2cc48138d50a611707bc2d933ac247f0edae990318"
+    "hash": "978b2d9850b5574332a843444c340ab4901413de50f715f2b8d78016cc9c1b24"
   },
   {
-    "id": "notstaff-lainpanic",
-    "slug": "notstaff-lainpanic",
+    "id": "staff6773-lainpanic",
+    "slug": "staff6773-lainpanic",
     "name": "Lain Panic",
-    "author": "Notstaff",
+    "author": "staFF6773",
     "tags": [],
-    "dirPath": "src/Notstaff/LainPanic",
+    "dirPath": "src/staFF6773/LainPanic",
     "description": "# Lain Panic\n\nVariante monocroma de **Lain** que hereda su estructura mediante `extends` y toma como fondo el retrato ditereado de Lain sobre un kernel panic.\n\n## Características\n\n- **Herencia V2:** hereda colores, tipografía y detalles de `lain_santiagolxx`, sobrescribiendo solo lo necesario\n- **Paleta monocroma:** negro absoluto y blancos duros, con rojo de pánico reservado para errores\n- **Estética de terminal:** bordes casi rectos, scrollbar delgada en grises y filtros de iconos en blanco\n- **Fondo integrado:** la imagen se atenúa y desenfoca para que el texto siga siendo legible\n",
     "verified": true,
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/LainPanic/V1/preview.4137ca37.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/LainPanic/V1/preview.4137ca37.png",
         "showcaseUrl": null,
-        "dirPath": "src/Notstaff/LainPanic/V1",
+        "dirPath": "src/staFF6773/LainPanic/V1",
         "date": "2026-11-05T19:31:06-06:00",
         "changelog": null,
         "files": [
           {
             "name": "Definition.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/LainPanic/V1/Definition.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/LainPanic/V1/Definition.toml"
           },
           {
             "name": "Meta.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/LainPanic/V1/Meta.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/LainPanic/V1/Meta.toml"
           },
           {
             "name": "bg.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/LainPanic/V1/bg.67b43c5a.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/LainPanic/V1/bg.67b43c5a.png"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/LainPanic/V1/preview.4137ca37.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/LainPanic/V1/preview.4137ca37.png"
           }
         ],
         "injectsCss": false,
         "extends": "lain_santiagolxx",
         "extendsTheme": "santiagolxx-lain",
-        "hash": "8bfe0b7b5999c813067c30d742387563c684506c5303e33cb75f45b1f7aef77f"
+        "hash": "0749da7df0fb3a01c64f1c4f37f01248cbaecb9f2e492abd5d1d3307ead375f8"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/LainPanic/V1/preview.4137ca37.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/LainPanic/V1/preview.4137ca37.png",
     "date": "2026-11-05T19:31:06-06:00",
     "extends": "lain_santiagolxx",
     "extendsTheme": "santiagolxx-lain",
-    "hash": "e42f2380a8cdb79e2aa25115b2bdd2ac77fdee0636cfd6b22afa32ebdd8d9ddf"
+    "hash": "4c2e3552e8b02acf979128bbc27e40bee666ba36be3e27d665cd7ef407b74fd7"
   },
   {
-    "id": "notstaff-louise",
-    "slug": "notstaff-louise",
+    "id": "staff6773-louise",
+    "slug": "staff6773-louise",
     "name": "Louise",
-    "author": "Notstaff",
+    "author": "staFF6773",
     "tags": [],
-    "dirPath": "src/Notstaff/Louise",
+    "dirPath": "src/staFF6773/Louise",
     "description": "# Louise\n\nUn tema claro y vibrante inspirado en Louise, construido únicamente con tonos blancos y rosados extraídos de su ilustración de fondo. La paleta es sólida, limpia y coherente, con acentos rosas vivos que resaltan sobre superficies blancas y cremosas.\n\n## Características\n\n- **Paleta blanco y rosa:** Colores tomados directamente del arte de Louise, sin tonos ajenos.\n- **Tema claro y luminoso:** Fondos blancos con tintes rosados muy suaves.\n- **Acento rosa sólido:** Detalles en `#f06292` que dan fuerza a los elementos interactivos.\n- **Fondo nítido:** Sin desenfoque (`0px`) para mostrar `bg.jpg` con total claridad.\n- **Scrollbar personalizada:** Indicador rosa vibrante sobre fondo blanco rosado.\n- **V1:** Usa `Inject.css` para eliminar el `brightness(0.4)` forzado del fondo y el `blur(12px)` del header de instancias, logrando una experiencia clara realmente limpia.\n",
     "verified": true,
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Louise/V1/preview.0213af5b.png",
-        "showcaseUrl": "https://themes.cubiclauncher.org/src/Notstaff/Louise/V1/Showcase.7dbfea1b.png",
-        "dirPath": "src/Notstaff/Louise/V1",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Louise/V1/preview.0213af5b.png",
+        "showcaseUrl": "https://themes.cubiclauncher.org/src/staFF6773/Louise/V1/Showcase.7dbfea1b.png",
+        "dirPath": "src/staFF6773/Louise/V1",
         "date": "2026-07-24T00:00:59-04:00",
         "changelog": "# V2\n\n- Migración al sistema V2 de CubicLauncher (`Meta.toml` + `Definition.toml` + `Inject.css`).\n- Misma paleta blanco/rosado del V1.\n- Fondo nítido sin desenfoque (`image_blur = 0.0`) y opacidad completa (`image_opacity = 1.0`).\n- `Inject.css` para eliminar el `brightness(0.4)` forzado del fondo y el `blur(12px)` del header de instancias.\n- Fondos sólidos en dropdowns, inputs y selects para evitar transparencias inconsistentes con el tema claro.\n",
         "files": [
           {
             "name": "Definition.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Louise/V1/Definition.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Louise/V1/Definition.toml"
           },
           {
             "name": "Inject.css",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Louise/V1/Inject.css"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Louise/V1/Inject.css"
           },
           {
             "name": "Meta.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Louise/V1/Meta.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Louise/V1/Meta.toml"
           },
           {
             "name": "changelog.md",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Louise/V1/changelog.md"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Louise/V1/changelog.md"
           },
           {
             "name": "Showcase.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Louise/V1/Showcase.7dbfea1b.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Louise/V1/Showcase.7dbfea1b.png"
           },
           {
             "name": "bg.jpg",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Louise/V1/bg.6b43ac00.jpg"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Louise/V1/bg.6b43ac00.jpg"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Louise/V1/preview.0213af5b.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Louise/V1/preview.0213af5b.png"
           }
         ],
         "injectsCss": true,
-        "hash": "f963ab9f66ed7045650d9e5ca33bcf852dec5d4356ad9ff31afc63e98123215f"
+        "hash": "182aba59e0c90123328685d935cbe7eddd381102ff9e55e6f0ba120f846e188c"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Louise/V1/preview.0213af5b.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Louise/V1/preview.0213af5b.png",
     "date": "2026-07-24T00:00:59-04:00",
-    "hash": "769ec4765c9671142b1d7d14146d56bd22039a2b1b4601d7a21b2eb63747b65e"
+    "hash": "09613675c415f9b04a725e9e967fbf3f7699e8f5b7d40a355cc9178d3e618c67"
   },
   {
-    "id": "notstaff-memento",
-    "slug": "notstaff-memento",
+    "id": "staff6773-memento",
+    "slug": "staff6773-memento",
     "name": "Memento",
-    "author": "Notstaff",
+    "author": "staFF6773",
     "tags": [],
-    "dirPath": "src/Notstaff/Memento",
+    "dirPath": "src/staFF6773/Memento",
     "description": "Negro carbón, detalles marfil y un grabado de calavera. Minimalismo oscuro.",
     "verified": false,
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Memento/V1/preview.5ea932bc.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Memento/V1/preview.5ea932bc.png",
         "showcaseUrl": null,
-        "dirPath": "src/Notstaff/Memento/V1",
+        "dirPath": "src/staFF6773/Memento/V1",
         "date": "2026-09-09T01:38:28-06:00",
         "changelog": null,
         "files": [
           {
             "name": "Definition.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Memento/V1/Definition.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Memento/V1/Definition.toml"
           },
           {
             "name": "Inject.css",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Memento/V1/Inject.css"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Memento/V1/Inject.css"
           },
           {
             "name": "Meta.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Memento/V1/Meta.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Memento/V1/Meta.toml"
           },
           {
             "name": "bg.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Memento/V1/bg.5d4e5e79.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Memento/V1/bg.5d4e5e79.png"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Memento/V1/preview.5ea932bc.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Memento/V1/preview.5ea932bc.png"
           }
         ],
         "injectsCss": true,
-        "hash": "aa869a078f29828776f8ee585a58bab97aab68ce53d8ce8d600bc38b09d9e633"
+        "hash": "d2261b7fcd6b335a6abefcd1dd87d24f76445c4d8987e79701e4cf7f32d18358"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Memento/V1/preview.5ea932bc.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Memento/V1/preview.5ea932bc.png",
     "date": "2026-09-09T01:38:28-06:00",
-    "hash": "c3a03482dc8dafd04d1d4322f69d61211d8394044eea521f4e2b84be1a806ec9"
+    "hash": "64043ac7a72ceb839a8b12802f1a9fc33abddea49227c1fb496c1bb22c553044"
   },
   {
-    "id": "notstaff-northern-mist",
-    "slug": "notstaff-northern-mist",
+    "id": "staff6773-northern-mist",
+    "slug": "staff6773-northern-mist",
     "name": "Northern Mist",
-    "author": "Notstaff",
+    "author": "staFF6773",
     "tags": [],
-    "dirPath": "src/Notstaff/Northern_Mist",
+    "dirPath": "src/staFF6773/Northern_Mist",
     "description": "# Northern Mist\n\nUn tema minimalista y refinado inspirado en la naturaleza, con superficies en tonos salvia suaves, profundidad brumosa, contraste moderado y un estilo de interfaz de usuario flotante y coherente.",
     "verified": true,
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Northern_Mist/V1/preview.34a29ac7.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Northern_Mist/V1/preview.34a29ac7.png",
         "showcaseUrl": null,
-        "dirPath": "src/Notstaff/Northern_Mist/V1",
+        "dirPath": "src/staFF6773/Northern_Mist/V1",
         "date": "2026-08-22T18:51:33-06:00",
         "changelog": null,
         "files": [
           {
             "name": "Definition.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Northern_Mist/V1/Definition.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Northern_Mist/V1/Definition.toml"
           },
           {
             "name": "Meta.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Northern_Mist/V1/Meta.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Northern_Mist/V1/Meta.toml"
           },
           {
             "name": "bg.jpg",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Northern_Mist/V1/bg.84e448d0.jpg"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Northern_Mist/V1/bg.84e448d0.jpg"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Northern_Mist/V1/preview.34a29ac7.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Northern_Mist/V1/preview.34a29ac7.png"
           }
         ],
         "injectsCss": false,
-        "hash": "87d395b7be411d7e74f55559125ad063f3d494cb6c1ad5ef23e9d4c483789a7f"
+        "hash": "39560d9fa045ce6c4b2f0bda0fe62485d2ba29c551b68d28ea5171f46667ba00"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Northern_Mist/V1/preview.34a29ac7.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Northern_Mist/V1/preview.34a29ac7.png",
     "date": "2026-08-22T18:51:33-06:00",
-    "hash": "146358c81641e4b40c70c7027a1fd65e813b23d200359e65f47b66a0f171220a"
+    "hash": "1d07ac837eb480197e33cda9bc891ea526ad770a09de28a33e759dde63cfe152"
   },
   {
-    "id": "notstaff-petalveil",
-    "slug": "notstaff-petalveil",
+    "id": "staff6773-petalveil",
+    "slug": "staff6773-petalveil",
     "name": "Petal Veil",
-    "author": "Notstaff",
+    "author": "staFF6773",
     "tags": [],
-    "dirPath": "src/Notstaff/PetalVeil",
+    "dirPath": "src/staFF6773/PetalVeil",
     "description": "# Petal Veil\n\nUn tema suave para CubicLauncher inspirado en el collage de anime incluido. Las superficies en tonos marfil y lavanda, los detalles en rosa, el texto en ciruela y los botones satinados crean un aspecto coherente en la barra lateral, los ajustes y los menús. El fondo de pantalla original se mantiene nítido, con una capa superpuesta más clara en la pantalla de bienvenida y superficies de lectura más opacas donde es necesario.",
     "verified": true,
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/PetalVeil/V1/preview.53a2dc04.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/PetalVeil/V1/preview.53a2dc04.png",
         "showcaseUrl": null,
-        "dirPath": "src/Notstaff/PetalVeil/V1",
+        "dirPath": "src/staFF6773/PetalVeil/V1",
         "date": "2026-09-08T20:17:29-06:00",
         "changelog": null,
         "files": [
           {
             "name": "Definition.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/PetalVeil/V1/Definition.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/PetalVeil/V1/Definition.toml"
           },
           {
             "name": "Inject.css",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/PetalVeil/V1/Inject.css"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/PetalVeil/V1/Inject.css"
           },
           {
             "name": "Meta.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/PetalVeil/V1/Meta.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/PetalVeil/V1/Meta.toml"
           },
           {
             "name": "background.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/PetalVeil/V1/background.e78b8633.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/PetalVeil/V1/background.e78b8633.png"
           },
           {
             "name": "icons/preview.svg",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/PetalVeil/V1/icons/preview.975dd231.svg"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/PetalVeil/V1/icons/preview.975dd231.svg"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/PetalVeil/V1/preview.53a2dc04.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/PetalVeil/V1/preview.53a2dc04.png"
           }
         ],
         "injectsCss": true,
-        "hash": "7cc162e2aad9739bc75b596ddebd86c2ddc0aa515484f3f08b74bb637af5b992"
+        "hash": "78cc1796c5bfcad611a9ca60e8a894a883574ba060f16c6b489055e42959b843"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/PetalVeil/V1/preview.53a2dc04.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/PetalVeil/V1/preview.53a2dc04.png",
     "date": "2026-09-08T20:17:29-06:00",
-    "hash": "f8e15e656ee4934721a392c683c7a35c990ea7fedf84f2f6349349889a7b0884"
+    "hash": "aebe3b63ffee3a9b5f12339d298109d82a7c2661bf9a5428410cce68ec91dcee"
   },
   {
-    "id": "notstaff-starlit02",
-    "slug": "notstaff-starlit02",
+    "id": "staff6773-starlit02",
+    "slug": "staff6773-starlit02",
     "name": "Starlit 02",
     "author": "staFF6773",
     "tags": [],
-    "dirPath": "src/Notstaff/Starlit02",
+    "dirPath": "src/staFF6773/Starlit02",
     "description": "Zero Two bajo las estrellas. Azul noche, lavanda y un fondo animado ligero, sin desenfoques.",
     "verified": true,
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Starlit02/V1/preview.dd622d92.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Starlit02/V1/preview.dd622d92.png",
         "showcaseUrl": null,
-        "dirPath": "src/Notstaff/Starlit02/V1",
+        "dirPath": "src/staFF6773/Starlit02/V1",
         "date": "2026-09-18T23:33:17-06:00",
         "changelog": null,
         "files": [
           {
             "name": "Definition.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Starlit02/V1/Definition.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Starlit02/V1/Definition.toml"
           },
           {
             "name": "Inject.css",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Starlit02/V1/Inject.css"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Starlit02/V1/Inject.css"
           },
           {
             "name": "Meta.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Starlit02/V1/Meta.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Starlit02/V1/Meta.toml"
           },
           {
             "name": "bg.webp",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Starlit02/V1/bg.e445c32d.webp"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Starlit02/V1/bg.e445c32d.webp"
           },
           {
             "name": "preview.svg",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Starlit02/V1/preview.ce75a4b6.svg"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Starlit02/V1/preview.ce75a4b6.svg"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Starlit02/V1/preview.dd622d92.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Starlit02/V1/preview.dd622d92.png"
           }
         ],
         "injectsCss": true,
-        "hash": "acd1f2a4992f008b96cb70691bffe4e668d63de3319768c77af359581b205786"
+        "hash": "e26825f783083a3ba28ce92cb058bb46701ad50762494c0fee727414e7dc614b"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Starlit02/V1/preview.dd622d92.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Starlit02/V1/preview.dd622d92.png",
     "date": "2026-09-18T23:33:17-06:00",
-    "hash": "1f9ad5aca6866aa4afbab79b612290fd6a75c0debf7b50d62157e7c5aedcd04e"
+    "hash": "7f1342fedc696531b443065b3dd7e05ec8cc877062618c23a43acbc000b290a4"
   },
   {
-    "id": "notstaff-tsukiko",
-    "slug": "notstaff-tsukiko",
+    "id": "staff6773-tsukiko",
+    "slug": "staff6773-tsukiko",
     "name": "Tsukiko",
-    "author": "Notstaff",
+    "author": "staFF6773",
     "tags": [],
-    "dirPath": "src/Notstaff/Tsukiko",
+    "dirPath": "src/staFF6773/Tsukiko",
     "description": "# Tsukiko\n\nUn tema oscuro, minimalista y bonito para CubicLauncher. Superficies en tonos cacao cálidos, toques en rosa palo, esquinas redondeadas y la tipografía Nunito, con un suave fondo de pantalla de anime de cuatro paneles detrás de la interfaz.\n\n## Credits and licenses\n\n- Fuente: Nunito, SIL Open Font License 1.1 (véase `fonts/OFL.txt`).\n- Fondo de pantalla: la ilustración pertenece a sus creadores originales. Ha sido utilizado en uso personal; asegúrate de que tienes derecho a redistribuirla antes de publicar este tema.\n",
     "verified": false,
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Tsukiko/V1/preview.45d6ec9b.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Tsukiko/V1/preview.45d6ec9b.png",
         "showcaseUrl": null,
-        "dirPath": "src/Notstaff/Tsukiko/V1",
+        "dirPath": "src/staFF6773/Tsukiko/V1",
         "date": "2026-10-08T23:01:25-06:00",
         "changelog": null,
         "files": [
           {
             "name": "Definition.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Tsukiko/V1/Definition.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Tsukiko/V1/Definition.toml"
           },
           {
             "name": "Inject.css",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Tsukiko/V1/Inject.css"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Tsukiko/V1/Inject.css"
           },
           {
             "name": "Meta.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Tsukiko/V1/Meta.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Tsukiko/V1/Meta.toml"
           },
           {
             "name": "fonts/OFL.txt",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/Tsukiko/V1/fonts/OFL.txt"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Tsukiko/V1/fonts/OFL.txt"
           },
           {
             "name": "bg.webp",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Tsukiko/V1/bg.80db1179.webp"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Tsukiko/V1/bg.80db1179.webp"
           },
           {
             "name": "fonts/Nunito-Bold.woff2",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Tsukiko/V1/fonts/Nunito-Bold.fa89300b.woff2"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Tsukiko/V1/fonts/Nunito-Bold.fa89300b.woff2"
           },
           {
             "name": "fonts/Nunito-Regular.woff2",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Tsukiko/V1/fonts/Nunito-Regular.a5906e15.woff2"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Tsukiko/V1/fonts/Nunito-Regular.a5906e15.woff2"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/Tsukiko/V1/preview.45d6ec9b.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Tsukiko/V1/preview.45d6ec9b.png"
           }
         ],
         "injectsCss": true,
-        "hash": "59b4dbfaaf344711fd4cc9381f4d2e000fca0f405e48f8596c339f8bdddbca01"
+        "hash": "19e8fc84307b1bc4e0f35edc73b8d50fca04d91e4d0bbbe34ee09e9961732c1d"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/Tsukiko/V1/preview.45d6ec9b.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Tsukiko/V1/preview.45d6ec9b.png",
     "date": "2026-10-08T23:01:25-06:00",
-    "hash": "5006be9b440c54b89a31c9adf1bbfb5fa2f76f8ef2270af0d82d069e605f1c4f"
+    "hash": "7d76f1349f5131b659da42248da5be9d2473b9f4925799d16287b61fa40fd567"
   },
   {
-    "id": "notstaff-yorha",
-    "slug": "notstaff-yorha",
+    "id": "staff6773-yorha",
+    "slug": "staff6773-yorha",
     "name": "YoRHa",
-    "author": "Notstaff",
+    "author": "staFF6773",
     "tags": [],
-    "dirPath": "src/Notstaff/YoRHa",
+    "dirPath": "src/staFF6773/YoRHa",
     "description": "# YoRHa\n\nTema minimalista de YoRHa con un fondo ilustrado muy llamativo y una vista previa personalizada.",
     "verified": true,
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/YoRHa/V1/preview.92613f15.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/YoRHa/V1/preview.92613f15.png",
         "showcaseUrl": null,
-        "dirPath": "src/Notstaff/YoRHa/V1",
+        "dirPath": "src/staFF6773/YoRHa/V1",
         "date": "2026-08-23T21:00:55-06:00",
         "changelog": null,
         "files": [
           {
             "name": "Definition.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/YoRHa/V1/Definition.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/YoRHa/V1/Definition.toml"
           },
           {
             "name": "Meta.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/YoRHa/V1/Meta.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/YoRHa/V1/Meta.toml"
           },
           {
             "name": "bg.webp",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/YoRHa/V1/bg.70db0a0f.webp"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/YoRHa/V1/bg.70db0a0f.webp"
           },
           {
             "name": "icons/preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/YoRHa/V1/icons/preview.ca07c42e.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/YoRHa/V1/icons/preview.ca07c42e.png"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/YoRHa/V1/preview.92613f15.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/YoRHa/V1/preview.92613f15.png"
           }
         ],
         "injectsCss": false,
-        "hash": "acaea50967bbdb8abcf5a26e71a712778dd952d2a3e012e03161736595413911"
+        "hash": "536afa0ac8b03e7f2fa7ba716200732139ca424237ecbbcd022a304223e94d70"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/YoRHa/V1/preview.92613f15.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/YoRHa/V1/preview.92613f15.png",
     "date": "2026-08-23T21:00:55-06:00",
-    "hash": "a5dab7f4383e7d810065b52dd8e451c5207eb2d9cc9c09a4b80227995a32b0e3"
+    "hash": "7b5d901550eaa0cee66cf2611dd2e5d0f3cd4e67f41de99bc5d5130d066b797f"
   },
   {
-    "id": "notstaff-chill",
-    "slug": "notstaff-chill",
+    "id": "staff6773-chill",
+    "slug": "staff6773-chill",
     "name": "Chill",
-    "author": "Notstaff",
+    "author": "staFF6773",
     "tags": [],
-    "dirPath": "src/Notstaff/chill",
+    "dirPath": "src/staFF6773/chill",
     "description": "# Chill\n\nUn tema relajante con tonos fríos azulados y una estética calmada. Los colores están extraídos del arte de fondo para una experiencia visual coherente y envolvente.\n\n## Características\n\n- **Paleta extraída del fondo:** Colores que armonizan perfectamente con la imagen de fondo\n- **Acento azul-cian frío:** Detalles en tonos azulados que guían la atención sin ser agresivos\n- **Fondos azul-grisáceos:** Tonos fríos en todas las superficies para una experiencia visual coherente\n- **Animaciones sutiles:** Transiciones suaves y efectos de glow en elementos interactivos\n- **Scrollbar personalizada:** Scrollbar delgada y elegante en tonos azul-cian\n- **Modales animados:** Transición de entrada suave para ventanas modales\n- **V2 con Inject.css:** Usa el nuevo sistema de inyección CSS para personalización avanzada\n",
     "verified": true,
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/chill/V1/preview.23807eaa.png",
-        "showcaseUrl": "https://themes.cubiclauncher.org/src/Notstaff/chill/V1/Showcase.99eb9a6b.png",
-        "dirPath": "src/Notstaff/chill/V1",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/chill/V1/preview.23807eaa.png",
+        "showcaseUrl": "https://themes.cubiclauncher.org/src/staFF6773/chill/V1/Showcase.99eb9a6b.png",
+        "dirPath": "src/staFF6773/chill/V1",
         "date": "2026-07-24T00:00:59-04:00",
         "changelog": "# V1\n\n- Lanzamiento inicial\n- Tema chill con tonos fríos azulados y teal\n",
         "files": [
           {
             "name": "Definition.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/chill/V1/Definition.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/chill/V1/Definition.toml"
           },
           {
             "name": "Inject.css",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/chill/V1/Inject.css"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/chill/V1/Inject.css"
           },
           {
             "name": "Meta.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/chill/V1/Meta.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/chill/V1/Meta.toml"
           },
           {
             "name": "changelog.md",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/chill/V1/changelog.md"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/chill/V1/changelog.md"
           },
           {
             "name": "Showcase.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/chill/V1/Showcase.99eb9a6b.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/chill/V1/Showcase.99eb9a6b.png"
           },
           {
             "name": "bg.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/chill/V1/bg.364f1276.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/chill/V1/bg.364f1276.png"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/chill/V1/preview.23807eaa.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/chill/V1/preview.23807eaa.png"
           }
         ],
         "injectsCss": true,
-        "hash": "8efadab07e64e9981007f393c538d350b3b9bd48294fce771eff2a70fa5defcc"
+        "hash": "357900ad34f3db24c334815a294b5baf83ae3625c4c4b6eb9b489dbf862b05c4"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/chill/V1/preview.23807eaa.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/chill/V1/preview.23807eaa.png",
     "date": "2026-07-24T00:00:59-04:00",
-    "hash": "97e87474ceb2976286bc0db0aba59b49b62d75a205e3a4c1118fd4f1c923cec7"
+    "hash": "a908c0c64534fa175a76d666f0ac5cfa3dab12097cbefba6903dd19c9e5e6246"
   },
   {
-    "id": "notstaff-windows7",
-    "slug": "notstaff-windows7",
+    "id": "staff6773-windows7",
+    "slug": "staff6773-windows7",
     "name": "Windows 7 Aero",
-    "author": "Notstaff",
+    "author": "staFF6773",
     "tags": [],
-    "dirPath": "src/Notstaff/windows7",
+    "dirPath": "src/staFF6773/windows7",
     "description": "# Windows 7 Aero\n\nTema para CubicLauncher inspirado en la interfaz **Aero Glass de Windows 7**.\n\n## Características\n\n- Fondo clásico visible: el wallpaper de Windows 7 se muestra sin blur y al 100% de opacidad.\n- Paleta unificada: todos los colores derivan de la paleta oficial Aero de Windows 7, sin tonos azul/turquesa mezclados.\n- Estilo Aero Glass: ventanas con gradientes azul oscuro, borde cian claro y sombras coherentes.\n- Reflejo superior característico: highlight horizontal en la parte alta de la sidebar, tooltips y cards, imitando el brillo de la barra de tareas de Windows 7.\n- Sidebar tipo barra de tareas: gradiente azul oscuro con backdrop-filter y borde iluminado.\n- Botones estilo Win7: degradado con reflejo superior, sombra suave y estados hover/active.\n- Scrollbar minimalista: ancho 7px con thumb azul Aero y borde sutil.\n- Fuente Segoe UI: la tipografía original del sistema.\n- Transiciones suaves: cambios de color y pequeños desplazamientos en botones con animaciones cortas.\n- Estructura sólida: CSS basado en el tema Angel para compatibilidad con los componentes del launcher.\n",
     "verified": true,
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/windows7/V1/preview.99e31754.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/windows7/V1/preview.99e31754.png",
         "showcaseUrl": null,
-        "dirPath": "src/Notstaff/windows7/V1",
+        "dirPath": "src/staFF6773/windows7/V1",
         "date": "2026-08-09T15:03:17-06:00",
         "changelog": null,
         "files": [
           {
             "name": "Definition.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/windows7/V1/Definition.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/windows7/V1/Definition.toml"
           },
           {
             "name": "Inject.css",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/windows7/V1/Inject.css"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/windows7/V1/Inject.css"
           },
           {
             "name": "Meta.toml",
-            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/Notstaff/windows7/V1/Meta.toml"
+            "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/windows7/V1/Meta.toml"
           },
           {
             "name": "bg.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/windows7/V1/bg.491d105e.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/windows7/V1/bg.491d105e.png"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/Notstaff/windows7/V1/preview.99e31754.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/windows7/V1/preview.99e31754.png"
           }
         ],
         "injectsCss": true,
-        "hash": "f42a98183c19d1da7e9efcca97afaf89933f4317a9b2e034a67d8d87534840a5"
+        "hash": "9e5f2e8240b17fe47431f78f04d73d5ef360d7f6462b05a74b418a74d0f26a89"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/Notstaff/windows7/V1/preview.99e31754.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/windows7/V1/preview.99e31754.png",
     "date": "2026-08-09T15:03:17-06:00",
-    "hash": "36abc84e1239eb30f8a99c65204c9dff8c8716e2512873cb3bb4cf033e59341c"
+    "hash": "7893923dda9dd09ea618b36445f39e5ce9c368556c2692c5aaeb75867a7bc0cb"
   },
   {
     "id": "santiagolxx-angel",
