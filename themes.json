@@ -4107,7 +4107,7 @@
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/AquaBlush/V1/preview.941ac2cd.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/AquaBlush/V1/preview.3f5be5a5.png",
         "showcaseUrl": null,
         "dirPath": "src/staFF6773/AquaBlush/V1",
         "date": "2026-12-17T19:14:48-06:00",
@@ -4126,18 +4126,22 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/AquaBlush/V1/Meta.toml"
           },
           {
+            "name": "background.webp",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/AquaBlush/V1/background.03a24e0e.webp"
+          },
+          {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/staFF6773/AquaBlush/V1/preview.941ac2cd.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/AquaBlush/V1/preview.3f5be5a5.png"
           }
         ],
         "injectsCss": true,
-        "hash": "3804db5c9e6a9a620ce58d486189ab99ac78a5b05ba6b7863ed9b194be7eeaf2"
+        "hash": "95c2dd375cf038c167677c8b5692221e0f5647fe13c40121c16d3518915fcc29"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/AquaBlush/V1/preview.941ac2cd.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/AquaBlush/V1/preview.3f5be5a5.png",
     "date": "2026-12-17T19:14:48-06:00",
-    "hash": "063729371168ae9e52cf85e9e3c306481f8c0a57d9d01d6702d6fcaca2dd90f7"
+    "hash": "6e1977cf2dd3050c2a9d21a7497d74268705c997ccc4a07017d1e3c83815764d"
   },
   {
     "id": "staff6773-blur",
@@ -4151,8 +4155,8 @@
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Blur/V1/preview.59518277.png",
-        "showcaseUrl": null,
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Blur/V1/preview.1100bd1c.png",
+        "showcaseUrl": "https://themes.cubiclauncher.org/src/staFF6773/Blur/V1/Showcase.a369462b.png",
         "dirPath": "src/staFF6773/Blur/V1",
         "date": "2026-12-17T19:14:48-06:00",
         "changelog": null,
@@ -4166,18 +4170,26 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Blur/V1/Meta.toml"
           },
           {
+            "name": "Showcase.png",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Blur/V1/Showcase.a369462b.png"
+          },
+          {
+            "name": "bg.png",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Blur/V1/bg.6f770919.png"
+          },
+          {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/staFF6773/Blur/V1/preview.59518277.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Blur/V1/preview.1100bd1c.png"
           }
         ],
         "injectsCss": false,
-        "hash": "abcd0f67e05e93b7cb45976a5fbfd494f928e6d5578b5d535955562de64a1873"
+        "hash": "2fe586a04081d85a03fc875d2de4090f460c592ea786ca35b7f5a850e2c3972c"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Blur/V1/preview.59518277.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Blur/V1/preview.1100bd1c.png",
     "date": "2026-12-17T19:14:48-06:00",
-    "hash": "2318a1c111b05986814425f66fb1fd4b5a041bb89db30eddf5d5f078c99188c6"
+    "hash": "8e723fe110f9a15c8f5c58599ef74570ed27195c8c2c1579546abfd4fb82d6c1"
   },
   {
     "id": "staff6773-bunnygirl",
@@ -4191,7 +4203,7 @@
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/BunnyGirl/V1/preview.93b663c3.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/BunnyGirl/V1/preview.b29e656b.png",
         "showcaseUrl": null,
         "dirPath": "src/staFF6773/BunnyGirl/V1",
         "date": "2026-12-17T19:14:48-06:00",
@@ -4210,18 +4222,22 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/BunnyGirl/V1/Meta.toml"
           },
           {
+            "name": "bg.webp",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/BunnyGirl/V1/bg.0fcec66e.webp"
+          },
+          {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/staFF6773/BunnyGirl/V1/preview.93b663c3.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/BunnyGirl/V1/preview.b29e656b.png"
           }
         ],
         "injectsCss": true,
-        "hash": "95e368589bc0c77a890a09d477f61c8530a929c5317a247dc2e2bba084c8cbbf"
+        "hash": "86da5faef4996f431bf11547a1c2811db09494283763387f21e1b85431ade48a"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/BunnyGirl/V1/preview.93b663c3.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/BunnyGirl/V1/preview.b29e656b.png",
     "date": "2026-12-17T19:14:48-06:00",
-    "hash": "fbcfbb88c6cf5bffa60aa3771ecc582f6294cbcdcef1d6858a438c48cd485c32"
+    "hash": "ff2b62630f7d0c5746b2dc5961000cf253353a738dedc18b399d4bffadb177e8"
   },
   {
     "id": "staff6773-cieloeterno",
@@ -4283,8 +4299,8 @@
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Clang/V1/preview.8a4a4028.png",
-        "showcaseUrl": null,
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Clang/V1/preview.64a14710.png",
+        "showcaseUrl": "https://themes.cubiclauncher.org/src/staFF6773/Clang/V1/Showcase.3d59426e.png",
         "dirPath": "src/staFF6773/Clang/V1",
         "date": "2026-12-17T19:14:48-06:00",
         "changelog": "# V2\n\n- Migración completa a sistema V2 (Meta.toml + Definition.toml + Inject.css)\n- Paleta de colores extraída del arte de fondo\n- Animaciones sutiles con Inject.css\n- Scrollbar personalizada\n- Transiciones suaves en elementos interactivos\n- Efecto de glow en elementos con acento\n",
@@ -4302,22 +4318,30 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Clang/V1/Meta.toml"
           },
           {
+            "name": "Showcase.png",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Clang/V1/Showcase.3d59426e.png"
+          },
+          {
+            "name": "bg.png",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Clang/V1/bg.8f9c094b.png"
+          },
+          {
             "name": "changelog.md",
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Clang/V1/changelog.md"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/staFF6773/Clang/V1/preview.8a4a4028.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Clang/V1/preview.64a14710.png"
           }
         ],
         "injectsCss": true,
-        "hash": "4373fa507af3a022aa740fa1f6756f7690eb9baf4516d38b0a2586275c4b34cc"
+        "hash": "600cd9025e7e9f586433ab3e6033c6806320f1549ed7ccd53926a4202fe6b8e1"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Clang/V1/preview.8a4a4028.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Clang/V1/preview.64a14710.png",
     "date": "2026-12-17T19:14:48-06:00",
-    "hash": "d437cf2986cbd720bc46de8a275ce5da0fa426b7e6b7577d9e3eeaa393761ad3"
+    "hash": "1ff75a3ff9de8f6993752efc56a02ba762c3884d2f3fc43b995db30d381c7865"
   },
   {
     "id": "staff6773-inkwitch",
@@ -4331,7 +4355,7 @@
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/InkWitch/V1/preview.13f6a365.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/InkWitch/V1/preview.6f5fe0e5.png",
         "showcaseUrl": null,
         "dirPath": "src/staFF6773/InkWitch/V1",
         "date": "2026-12-17T19:14:48-06:00",
@@ -4350,22 +4374,34 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/InkWitch/V1/Meta.toml"
           },
           {
+            "name": "bg.jpg",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/InkWitch/V1/bg.059080bd.jpg"
+          },
+          {
             "name": "fonts/OFL.txt",
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/InkWitch/V1/fonts/OFL.txt"
           },
           {
+            "name": "fonts/Oswald.woff2",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/InkWitch/V1/fonts/Oswald.e22a0139.woff2"
+          },
+          {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/staFF6773/InkWitch/V1/preview.13f6a365.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/InkWitch/V1/preview.6f5fe0e5.png"
+          },
+          {
+            "name": "preview.svg",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/InkWitch/V1/preview.750713f0.svg"
           }
         ],
         "injectsCss": true,
-        "hash": "8ba1ecba0d87b0a568d6c5c50db45669a13b23cb8e9a35b7317000af66c1c687"
+        "hash": "4af0009c527b3c10d73d9f1a27430ae757b77e3ff2b090fb1d9398fec0710191"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/InkWitch/V1/preview.13f6a365.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/InkWitch/V1/preview.6f5fe0e5.png",
     "date": "2026-12-17T19:14:48-06:00",
-    "hash": "7c83dc5e82b2ebfe3f6d127727efc7c1cb97cc8749cc9787d1bc1d69d6e21d5d"
+    "hash": "ae3bd68c5be63edc1269a0ebdeecabe8e1dc9331f5d9de5af5a4f06871ab5415"
   },
   {
     "id": "staff6773-islakeepsake",
@@ -4379,7 +4415,7 @@
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/IslaKeepsake/V1/preview.f16e3813.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/IslaKeepsake/V1/preview.cebae4aa.png",
         "showcaseUrl": null,
         "dirPath": "src/staFF6773/IslaKeepsake/V1",
         "date": "2026-12-17T19:14:48-06:00",
@@ -4398,26 +4434,42 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/IslaKeepsake/V1/Meta.toml"
           },
           {
+            "name": "bg.jpg",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/IslaKeepsake/V1/bg.6891f166.jpg"
+          },
+          {
             "name": "fonts/Lora-OFL.txt",
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/IslaKeepsake/V1/fonts/Lora-OFL.txt"
+          },
+          {
+            "name": "fonts/Lora.woff2",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/IslaKeepsake/V1/fonts/Lora.6918f101.woff2"
           },
           {
             "name": "fonts/Manrope-OFL.txt",
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/IslaKeepsake/V1/fonts/Manrope-OFL.txt"
           },
           {
+            "name": "fonts/Manrope.woff2",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/IslaKeepsake/V1/fonts/Manrope.6dcd1eff.woff2"
+          },
+          {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/staFF6773/IslaKeepsake/V1/preview.f16e3813.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/IslaKeepsake/V1/preview.cebae4aa.png"
+          },
+          {
+            "name": "preview.svg",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/IslaKeepsake/V1/preview.e36a9cee.svg"
           }
         ],
         "injectsCss": true,
-        "hash": "dbbfac1133a25c29cd831091ea2880a31489c333a85cb1d8426cd0b43d3f3c67"
+        "hash": "2aeb199bbd8bf6a62b583bca8d3d50f1ff2c45d5683407314e2cf05efb3ef875"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/IslaKeepsake/V1/preview.f16e3813.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/IslaKeepsake/V1/preview.cebae4aa.png",
     "date": "2026-12-17T19:14:48-06:00",
-    "hash": "b3161cba1eae4ad59b1495835f28118efbd51eddba55ecfdebd1da433b02a947"
+    "hash": "357ea8aeb198777a39fa9d9f9a107ee1f2aefba25bd804a7b519d173b6a442b9"
   },
   {
     "id": "staff6773-lain-theme",
@@ -4431,8 +4483,8 @@
     "versions": [
       {
         "version": "V2",
-        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V2/preview.5e6f60df.png",
-        "showcaseUrl": null,
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V2/preview.a3e18aa7.png",
+        "showcaseUrl": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V2/Showcase.e341be4f.png",
         "dirPath": "src/staFF6773/Lain Theme/V2",
         "date": "2026-12-17T19:14:48-06:00",
         "changelog": "# Migracion a Themes V2\n",
@@ -4446,6 +4498,10 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Lain Theme/V2/Fonts/OFL.txt"
           },
           {
+            "name": "Fonts/Syne.ttf",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V2/Fonts/Syne.ee2de91f.ttf"
+          },
+          {
             "name": "Inject.css",
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Lain Theme/V2/Inject.css"
           },
@@ -4454,21 +4510,29 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Lain Theme/V2/Meta.toml"
           },
           {
+            "name": "Showcase.png",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V2/Showcase.e341be4f.png"
+          },
+          {
+            "name": "bg.png",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V2/bg.6bb4fd66.png"
+          },
+          {
             "name": "changelog.md",
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Lain Theme/V2/changelog.md"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V2/preview.5e6f60df.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V2/preview.a3e18aa7.png"
           }
         ],
         "injectsCss": true,
-        "hash": "651e3f1879aebef977b4fa078ea99cb2c21be60cb6897c4021d6439f96283b61"
+        "hash": "dfeddbd1e7b27235fad854b2a8e866b0d18dc2f60932664e9ee89f70f28f8288"
       },
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V1/preview.829f7947.png",
-        "showcaseUrl": null,
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V1/preview.da96c314.png",
+        "showcaseUrl": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V1/Showcase.98ebf4c1.png",
         "dirPath": "src/staFF6773/Lain Theme/V1",
         "date": "2026-12-17T19:14:48-06:00",
         "changelog": null,
@@ -4486,18 +4550,30 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Lain Theme/V1/OFL.txt"
           },
           {
+            "name": "Showcase.png",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V1/Showcase.98ebf4c1.png"
+          },
+          {
+            "name": "Syne.ttf",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V1/Syne.ee2de91f.ttf"
+          },
+          {
+            "name": "bg.png",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V1/bg.6bb4fd66.png"
+          },
+          {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V1/preview.829f7947.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V1/preview.da96c314.png"
           }
         ],
         "injectsCss": false,
-        "hash": "d80c4140c449780d63d10fa06b469d6d95e424e585cc307d68b58977d0f8c68d"
+        "hash": "1cd85915be097952f6d135741d75824f0fef41fdf80965061a4468cb78408c73"
       }
     ],
     "latestVersion": "V2",
-    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V2/preview.5e6f60df.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Lain Theme/V2/preview.a3e18aa7.png",
     "date": "2026-12-17T19:14:48-06:00",
-    "hash": "b0d1d6b6d4bc821c21538f2c7dbb1cb9a2a74e0b44586a3d794eabf1e653d4f9"
+    "hash": "978b2d9850b5574332a843444c340ab4901413de50f715f2b8d78016cc9c1b24"
   },
   {
     "id": "staff6773-lainpanic",
@@ -4511,7 +4587,7 @@
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/LainPanic/V1/preview.fb468821.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/LainPanic/V1/preview.060b72f3.png",
         "showcaseUrl": null,
         "dirPath": "src/staFF6773/LainPanic/V1",
         "date": "2026-12-17T19:14:48-06:00",
@@ -4526,22 +4602,26 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/LainPanic/V1/Meta.toml"
           },
           {
+            "name": "bg.png",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/LainPanic/V1/bg.67b43c5a.png"
+          },
+          {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/staFF6773/LainPanic/V1/preview.fb468821.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/LainPanic/V1/preview.060b72f3.png"
           }
         ],
         "injectsCss": false,
         "extends": "lain_santiagolxx",
         "extendsTheme": "santiagolxx-lain",
-        "hash": "c3ee5a16a8c73acae07bf41fa25ab4c4f6bd47d6389528c3f22e97cc924c28b2"
+        "hash": "0749da7df0fb3a01c64f1c4f37f01248cbaecb9f2e492abd5d1d3307ead375f8"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/LainPanic/V1/preview.fb468821.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/LainPanic/V1/preview.060b72f3.png",
     "date": "2026-12-17T19:14:48-06:00",
     "extends": "lain_santiagolxx",
     "extendsTheme": "santiagolxx-lain",
-    "hash": "294acb7bd12c1fd89a89c283a6aa03473924c7104317dbda7089d5ab95234d16"
+    "hash": "4c2e3552e8b02acf979128bbc27e40bee666ba36be3e27d665cd7ef407b74fd7"
   },
   {
     "id": "staff6773-louise",
@@ -4555,8 +4635,8 @@
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Louise/V1/preview.566c02ab.png",
-        "showcaseUrl": null,
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Louise/V1/preview.ee05ed2f.png",
+        "showcaseUrl": "https://themes.cubiclauncher.org/src/staFF6773/Louise/V1/Showcase.7dbfea1b.png",
         "dirPath": "src/staFF6773/Louise/V1",
         "date": "2026-12-17T19:14:48-06:00",
         "changelog": "# V2\n\n- Migración al sistema V2 de CubicLauncher (`Meta.toml` + `Definition.toml` + `Inject.css`).\n- Misma paleta blanco/rosado del V1.\n- Fondo nítido sin desenfoque (`image_blur = 0.0`) y opacidad completa (`image_opacity = 1.0`).\n- `Inject.css` para eliminar el `brightness(0.4)` forzado del fondo y el `blur(12px)` del header de instancias.\n- Fondos sólidos en dropdowns, inputs y selects para evitar transparencias inconsistentes con el tema claro.\n",
@@ -4574,22 +4654,30 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Louise/V1/Meta.toml"
           },
           {
+            "name": "Showcase.png",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Louise/V1/Showcase.7dbfea1b.png"
+          },
+          {
+            "name": "bg.jpg",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Louise/V1/bg.6b43ac00.jpg"
+          },
+          {
             "name": "changelog.md",
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Louise/V1/changelog.md"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/staFF6773/Louise/V1/preview.566c02ab.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Louise/V1/preview.ee05ed2f.png"
           }
         ],
         "injectsCss": true,
-        "hash": "1ddf3c827528cc01e504e69585138e0f053bf062a9acb9707dd191653de4dc6f"
+        "hash": "182aba59e0c90123328685d935cbe7eddd381102ff9e55e6f0ba120f846e188c"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Louise/V1/preview.566c02ab.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Louise/V1/preview.ee05ed2f.png",
     "date": "2026-12-17T19:14:48-06:00",
-    "hash": "b8fdb1559aeb84c18f48cd1699ab752518481fba84d08748957cd89ad8b2528b"
+    "hash": "09613675c415f9b04a725e9e967fbf3f7699e8f5b7d40a355cc9178d3e618c67"
   },
   {
     "id": "staff6773-memento",
@@ -4603,7 +4691,7 @@
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Memento/V1/preview.ef0f93a9.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Memento/V1/preview.80a07a0e.png",
         "showcaseUrl": null,
         "dirPath": "src/staFF6773/Memento/V1",
         "date": "2026-12-17T19:14:48-06:00",
@@ -4622,18 +4710,22 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Memento/V1/Meta.toml"
           },
           {
+            "name": "bg.png",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Memento/V1/bg.5d4e5e79.png"
+          },
+          {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/staFF6773/Memento/V1/preview.ef0f93a9.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Memento/V1/preview.80a07a0e.png"
           }
         ],
         "injectsCss": true,
-        "hash": "94cc798a1eaac566040dceda59ec0d1d68337def93eab1fdd28f64a6e4ffff6b"
+        "hash": "d2261b7fcd6b335a6abefcd1dd87d24f76445c4d8987e79701e4cf7f32d18358"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Memento/V1/preview.ef0f93a9.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Memento/V1/preview.80a07a0e.png",
     "date": "2026-12-17T19:14:48-06:00",
-    "hash": "a66e90969e96049111d240526a8a3037f2e3fdd798afa069a3968f1875be6ec1"
+    "hash": "64043ac7a72ceb839a8b12802f1a9fc33abddea49227c1fb496c1bb22c553044"
   },
   {
     "id": "staff6773-northern-mist",
@@ -4647,7 +4739,7 @@
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Northern_Mist/V1/preview.9a51d841.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Northern_Mist/V1/preview.605e4483.png",
         "showcaseUrl": null,
         "dirPath": "src/staFF6773/Northern_Mist/V1",
         "date": "2026-12-17T19:14:48-06:00",
@@ -4662,18 +4754,22 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Northern_Mist/V1/Meta.toml"
           },
           {
+            "name": "bg.jpg",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Northern_Mist/V1/bg.84e448d0.jpg"
+          },
+          {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/staFF6773/Northern_Mist/V1/preview.9a51d841.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Northern_Mist/V1/preview.605e4483.png"
           }
         ],
         "injectsCss": false,
-        "hash": "1fbc8a3fcb7c4a5936589fc524c69717574bbe841da89441468da46500e9a723"
+        "hash": "39560d9fa045ce6c4b2f0bda0fe62485d2ba29c551b68d28ea5171f46667ba00"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Northern_Mist/V1/preview.9a51d841.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Northern_Mist/V1/preview.605e4483.png",
     "date": "2026-12-17T19:14:48-06:00",
-    "hash": "cd6ea3405f49adde2656cc2b6a0d2233b2f5ee8de20fee7e47b18626050c2add"
+    "hash": "1d07ac837eb480197e33cda9bc891ea526ad770a09de28a33e759dde63cfe152"
   },
   {
     "id": "staff6773-petalveil",
@@ -4687,7 +4783,7 @@
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/PetalVeil/V1/preview.e6a61efa.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/PetalVeil/V1/preview.6d793b2b.png",
         "showcaseUrl": null,
         "dirPath": "src/staFF6773/PetalVeil/V1",
         "date": "2026-12-17T19:14:48-06:00",
@@ -4706,18 +4802,26 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/PetalVeil/V1/Meta.toml"
           },
           {
+            "name": "background.png",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/PetalVeil/V1/background.e78b8633.png"
+          },
+          {
+            "name": "icons/preview.svg",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/PetalVeil/V1/icons/preview.975dd231.svg"
+          },
+          {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/staFF6773/PetalVeil/V1/preview.e6a61efa.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/PetalVeil/V1/preview.6d793b2b.png"
           }
         ],
         "injectsCss": true,
-        "hash": "da50e5254def8c72f6171a4f1c96e746a284a9ba98c0a8785af77f92b53aa25a"
+        "hash": "78cc1796c5bfcad611a9ca60e8a894a883574ba060f16c6b489055e42959b843"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/PetalVeil/V1/preview.e6a61efa.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/PetalVeil/V1/preview.6d793b2b.png",
     "date": "2026-12-17T19:14:48-06:00",
-    "hash": "ccb60b085e18e348bc904cf35dad916ef2b29ffc58e64ce8e3d22aa2c6531076"
+    "hash": "aebe3b63ffee3a9b5f12339d298109d82a7c2661bf9a5428410cce68ec91dcee"
   },
   {
     "id": "staff6773-starlit02",
@@ -4731,7 +4835,7 @@
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Starlit02/V1/preview.2bf4ee91.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Starlit02/V1/preview.d379f08d.png",
         "showcaseUrl": null,
         "dirPath": "src/staFF6773/Starlit02/V1",
         "date": "2026-12-17T19:14:48-06:00",
@@ -4750,18 +4854,26 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Starlit02/V1/Meta.toml"
           },
           {
+            "name": "bg.webp",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Starlit02/V1/bg.e445c32d.webp"
+          },
+          {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/staFF6773/Starlit02/V1/preview.2bf4ee91.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Starlit02/V1/preview.d379f08d.png"
+          },
+          {
+            "name": "preview.svg",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Starlit02/V1/preview.ce75a4b6.svg"
           }
         ],
         "injectsCss": true,
-        "hash": "b7bbb76daf633bb552b01574a3bde6609420307ae977ab76569d8eced694b6d4"
+        "hash": "e26825f783083a3ba28ce92cb058bb46701ad50762494c0fee727414e7dc614b"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Starlit02/V1/preview.2bf4ee91.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Starlit02/V1/preview.d379f08d.png",
     "date": "2026-12-17T19:14:48-06:00",
-    "hash": "fb54620c528b8c96f36d07f06da86962dc25a3942a44ac6900715e8f0efe03c8"
+    "hash": "7f1342fedc696531b443065b3dd7e05ec8cc877062618c23a43acbc000b290a4"
   },
   {
     "id": "staff6773-tsukiko",
@@ -4775,7 +4887,7 @@
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Tsukiko/V1/preview.81b1fb0c.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Tsukiko/V1/preview.dc6288b2.png",
         "showcaseUrl": null,
         "dirPath": "src/staFF6773/Tsukiko/V1",
         "date": "2026-12-17T19:14:48-06:00",
@@ -4794,22 +4906,34 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Tsukiko/V1/Meta.toml"
           },
           {
+            "name": "bg.webp",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Tsukiko/V1/bg.80db1179.webp"
+          },
+          {
+            "name": "fonts/Nunito-Bold.woff2",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Tsukiko/V1/fonts/Nunito-Bold.fa89300b.woff2"
+          },
+          {
+            "name": "fonts/Nunito-Regular.woff2",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Tsukiko/V1/fonts/Nunito-Regular.a5906e15.woff2"
+          },
+          {
             "name": "fonts/OFL.txt",
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/Tsukiko/V1/fonts/OFL.txt"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/staFF6773/Tsukiko/V1/preview.81b1fb0c.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/Tsukiko/V1/preview.dc6288b2.png"
           }
         ],
         "injectsCss": true,
-        "hash": "5262bf5290d780f98bee13902338e079dddc107a16662bd7880011fb5f4a0b98"
+        "hash": "19e8fc84307b1bc4e0f35edc73b8d50fca04d91e4d0bbbe34ee09e9961732c1d"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Tsukiko/V1/preview.81b1fb0c.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/Tsukiko/V1/preview.dc6288b2.png",
     "date": "2026-12-17T19:14:48-06:00",
-    "hash": "1ecb826b59558af420df247ab2df163819a08ea5862462ee0f3c0e0273c462b5"
+    "hash": "7d76f1349f5131b659da42248da5be9d2473b9f4925799d16287b61fa40fd567"
   },
   {
     "id": "staff6773-yorha",
@@ -4823,7 +4947,7 @@
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/YoRHa/V1/preview.7cb8da29.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/YoRHa/V1/preview.d9ae9947.png",
         "showcaseUrl": null,
         "dirPath": "src/staFF6773/YoRHa/V1",
         "date": "2026-12-17T19:14:48-06:00",
@@ -4838,18 +4962,26 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/YoRHa/V1/Meta.toml"
           },
           {
+            "name": "bg.webp",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/YoRHa/V1/bg.70db0a0f.webp"
+          },
+          {
+            "name": "icons/preview.png",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/YoRHa/V1/icons/preview.ca07c42e.png"
+          },
+          {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/staFF6773/YoRHa/V1/preview.7cb8da29.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/YoRHa/V1/preview.d9ae9947.png"
           }
         ],
         "injectsCss": false,
-        "hash": "dca518f01eb0e190aafb633fb521ddc90d7a2f57fc1c019e668882a50c603a50"
+        "hash": "536afa0ac8b03e7f2fa7ba716200732139ca424237ecbbcd022a304223e94d70"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/YoRHa/V1/preview.7cb8da29.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/YoRHa/V1/preview.d9ae9947.png",
     "date": "2026-12-17T19:14:48-06:00",
-    "hash": "b104edd6af0783e7ccf1fc057ecf1f3bb8ef0f71a1b87c396afa5d0b42440613"
+    "hash": "7b5d901550eaa0cee66cf2611dd2e5d0f3cd4e67f41de99bc5d5130d066b797f"
   },
   {
     "id": "staff6773-chill",
@@ -4863,8 +4995,8 @@
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/chill/V1/preview.8a36c967.png",
-        "showcaseUrl": null,
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/chill/V1/preview.0b6eeefd.png",
+        "showcaseUrl": "https://themes.cubiclauncher.org/src/staFF6773/chill/V1/Showcase.99eb9a6b.png",
         "dirPath": "src/staFF6773/chill/V1",
         "date": "2026-12-17T19:14:48-06:00",
         "changelog": "# V1\n\n- Lanzamiento inicial\n- Tema chill con tonos fríos azulados y teal\n",
@@ -4882,22 +5014,30 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/chill/V1/Meta.toml"
           },
           {
+            "name": "Showcase.png",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/chill/V1/Showcase.99eb9a6b.png"
+          },
+          {
+            "name": "bg.png",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/chill/V1/bg.364f1276.png"
+          },
+          {
             "name": "changelog.md",
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/chill/V1/changelog.md"
           },
           {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/staFF6773/chill/V1/preview.8a36c967.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/chill/V1/preview.0b6eeefd.png"
           }
         ],
         "injectsCss": true,
-        "hash": "51019894c43d4e01ccedd38a47b565206f85fdaa436477baa79639c7e4440424"
+        "hash": "357900ad34f3db24c334815a294b5baf83ae3625c4c4b6eb9b489dbf862b05c4"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/chill/V1/preview.8a36c967.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/chill/V1/preview.0b6eeefd.png",
     "date": "2026-12-17T19:14:48-06:00",
-    "hash": "70410cfad8745b652dda5f569b77b6eeb1bafe0df03cf5db670af6b59765e0a0"
+    "hash": "a908c0c64534fa175a76d666f0ac5cfa3dab12097cbefba6903dd19c9e5e6246"
   },
   {
     "id": "staff6773-windows7",
@@ -4911,7 +5051,7 @@
     "versions": [
       {
         "version": "V1",
-        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/windows7/V1/preview.625eb98f.png",
+        "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/windows7/V1/preview.8fd06fa9.png",
         "showcaseUrl": null,
         "dirPath": "src/staFF6773/windows7/V1",
         "date": "2026-12-17T19:14:48-06:00",
@@ -4930,18 +5070,22 @@
             "url": "https://raw.githubusercontent.com/CubicLauncherDevs/Themes/refs/heads/master/src/staFF6773/windows7/V1/Meta.toml"
           },
           {
+            "name": "bg.png",
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/windows7/V1/bg.491d105e.png"
+          },
+          {
             "name": "preview.png",
-            "url": "https://themes.cubiclauncher.org/src/staFF6773/windows7/V1/preview.625eb98f.png"
+            "url": "https://themes.cubiclauncher.org/src/staFF6773/windows7/V1/preview.8fd06fa9.png"
           }
         ],
         "injectsCss": true,
-        "hash": "f5f8d375cce5a0d75a89493b6d359a13f5c9cc17f8bcebb86a8d48a2d5d6c676"
+        "hash": "9e5f2e8240b17fe47431f78f04d73d5ef360d7f6462b05a74b418a74d0f26a89"
       }
     ],
     "latestVersion": "V1",
-    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/windows7/V1/preview.625eb98f.png",
+    "previewUrl": "https://themes.cubiclauncher.org/src/staFF6773/windows7/V1/preview.8fd06fa9.png",
     "date": "2026-12-17T19:14:48-06:00",
-    "hash": "63cc04ecdce36e4b1e96c2a9243aa68dccca2c70394de22db121f6cd09c8a703"
+    "hash": "7893923dda9dd09ea618b36445f39e5ce9c368556c2692c5aaeb75867a7bc0cb"
   },
   {
     "id": "villas208-deadpool",
