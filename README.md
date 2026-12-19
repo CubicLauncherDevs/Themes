@@ -23,16 +23,18 @@ src/
 Cada tema vive bajo `src/Author/Theme/` con subcarpetas versionadas (`V1`, `V2`, ...).
 
 > Los archivos binarios (imágenes, fuentes) se suben a Cloudflare R2 y **no se almacenan en Git**.
-> El repositorio solo contiene archivos de texto (TOML, CSS, TXT, MD).
+> El repositorio solo contiene archivos de texto (TOML, TXT, MD; los `Inject.css` solo existen en temas antiguos).
 
 ## ¿Cómo agregar un theme nuevo?
 
 1. Creá `src/TuAutor/TuTema/theme.md` con la descripción.
 2. Creá `src/TuAutor/TuTema/V1/`.
 3. Agregá `Meta.toml` y `Definition.toml` (formato TOML de CubicLauncher).
-4. Agregá `bg.png` (o `.jpg`, `.jpeg`, `.gif`, `.webp`) como imagen de fondo. Si el tema usa `extends`, podés omitirla.
+4. Agregá `bg.png` (o `.jpg`, `.jpeg`, `.webp` estático) como imagen de fondo. Si el tema usa `extends`, podés omitirla.
 5. Opcional: agregá `Showcase.png`, fuentes, `changelog.md`, etc.
 6. Hacé commit y push a `master`.
+
+No se aceptan archivos `.css` ni imágenes animadas (`.gif`, WebP animado, APNG) en PRs nuevos.
 
 El CI se encarga del resto automáticamente.
 
@@ -122,16 +124,18 @@ existentes de los demás assets (bg, fuentes, etc.).
 El workflow `Generate + Assets to R2` corre en **push a master** y en **PR** cuando
 se modifican archivos en `src/`:
 
-1. **Detecta** qué directorios de versión cambiaron (ej: `src/4xnl/Jadol/V1`).
-2. **Optimiza** los PNGs nuevos con `oxipng`.
-3. **Genera previews** solo para los directorios modificados (`generate.js --dirs`).
+1. **Rechaza** archivos `.css` e imágenes animadas (`.gif`, WebP animado, APNG)
+   agregados o modificados en el PR/push (`scripts/check-forbidden-assets.mjs`).
+2. **Detecta** qué directorios de versión cambiaron (ej: `src/4xnl/Jadol/V1`).
+3. **Optimiza** los PNGs nuevos con `oxipng`.
+4. **Genera previews** solo para los directorios modificados (`generate.js --dirs`).
    Si cambia una base, también regenera los previews de los temas que la heredan.
-4. **Mergea** collections externas a `packages.json`.
-5. **Sube a R2** los assets binarios nuevos, actualiza `themes.json` con URLs de R2,
+5. **Mergea** collections externas a `packages.json`.
+6. **Sube a R2** los assets binarios nuevos, actualiza `themes.json` con URLs de R2,
    y borra los binarios locales (`scripts/upload-assets.mjs`).
    - Descubre automáticamente themes/versiones nuevos.
    - Preserva URLs R2 de assets que ya fueron subidos en ejecuciones anteriores.
-6. **Commit & push** los cambios (`[skip ci]` para evitar loops).
+7. **Commit & push** los cambios (`[skip ci]` para evitar loops).
 
 ## Archivo de temas — Themes Archive
 

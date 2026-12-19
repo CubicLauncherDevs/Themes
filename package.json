@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "test": "node --test scripts/theme-registry.test.mjs",
+    "test": "node --test scripts/theme-registry.test.mjs scripts/asset-rules.test.mjs",
     "hash": "node scripts/update-theme-hashes.mjs"
   },
   "dependencies": {

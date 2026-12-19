@@ -1,7 +1,8 @@
-import { execFileSync, execSync } from 'node:child_process';
+import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { collectChangedSourceFiles, findForbiddenAssetErrors } from './asset-rules.mjs';
 import {
   buildThemeRegistry,
   computeInstalledId,
@@ -33,22 +34,7 @@ function collectVersionDirs(themeDir) {
     .map((entry) => path.join(themeDir, entry));
 }
 
-function findAffectedVersionDirs() {
-  let output;
-  try {
-    output = execSync(`git diff --name-only ${baseRef}...HEAD -- src/`, {
-      encoding: 'utf8',
-      stdio: ['pipe', 'pipe', 'pipe'],
-    });
-  } catch (err) {
-    // Retry without the merge-base syntax if the base ref is not available
-    output = execSync(`git diff --name-only ${baseRef} HEAD -- src/`, {
-      encoding: 'utf8',
-      stdio: ['pipe', 'pipe', 'pipe'],
-    });
-  }
-
-  const files = output.split('\n').filter(Boolean);
+function findAffectedVersionDirs(files) {
   const dirs = new Set();
 
   for (const file of files) {
@@ -162,10 +148,11 @@ function validateVersionDir(versionDir, themeRegistry, requireBackground) {
   }
 
   const bgNames = ['bg.png', 'bg.jpg', 'bg.jpeg', 'bg.gif', 'bg.webp'];
+  const allowedBgNames = ['bg.png', 'bg.jpg', 'bg.jpeg', 'bg.webp'];
   const hasBg = bgNames.some((name) => fs.existsSync(path.join(versionDir, name)));
   if (!hasBg && !extendsId && requireBackground) {
     localErrors.push(
-      `Falta imagen de fondo en \`${versionDir}\`. Se espera uno de: ${bgNames.map((n) => `\`${n}\``).join(', ')}.`
+      `Falta imagen de fondo en \`${versionDir}\`. Se espera uno de: ${allowedBgNames.map((n) => `\`${n}\``).join(', ')}.`
     );
   }
 
@@ -190,7 +177,17 @@ function validateVersionDir(versionDir, themeRegistry, requireBackground) {
   return localErrors;
 }
 
-const versionDirs = findAffectedVersionDirs();
+let changedSourceFiles = [];
+try {
+  changedSourceFiles = collectChangedSourceFiles({ baseRef, cwd: ROOT });
+} catch (error) {
+  errors.push(
+    `No se pudo calcular el diff contra \`${baseRef}\`: ${error instanceof Error ? error.message : String(error)}`
+  );
+}
+
+const versionDirs = findAffectedVersionDirs(changedSourceFiles);
+errors.push(...findForbiddenAssetErrors(changedSourceFiles, ROOT));
 
 if (versionDirs.length === 0) {
   errors.push('No se detectaron cambios en directorios de versión bajo `src/`.');

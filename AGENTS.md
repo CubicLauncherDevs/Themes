@@ -49,7 +49,8 @@ Claves duplicadas entre secciones generan colisión y se sobrescriben (con warni
 - `[background]` no genera variables CSS: expone el fondo del tema
   (`reference_path`, `image_blur`, `image_opacity`).
 - `Meta.toml` va con campos **en la raíz** (`name`, `author`, `version`,
-  `description`, `injects_css`, `format`, `extends`), no bajo `[meta]`.
+  `description`, `format`, `extends`), no bajo `[meta]`. `injects_css` solo existe
+  en temas antiguos y no se acepta en PRs nuevos.
 
 ### Herencia (`extends`)
 
@@ -68,24 +69,29 @@ Claves duplicadas entre secciones generan colisión y se sobrescriben (con warni
 ## Checklist al crear/arreglar un tema
 
 1. `src/Autor/Tema/theme.md` con la descripción.
-2. `src/Autor/Tema/V1/` con `Meta.toml`, `Definition.toml` y un `bg.png|jpg|gif|webp`
-   (opcional si el tema usa `extends`).
+2. `src/Autor/Tema/V1/` con `Meta.toml`, `Definition.toml` y un `bg.png|jpg|jpeg|webp`
+   estático (opcional si el tema usa `extends`).
 3. Verificá que **no exista ningún `[theme.`** en `Definition.toml`.
 4. Validá que el TOML parsee (p. ej. `python3 -c "import tomllib; tomllib.load(open('Definition.toml','rb'))"`).
-5. Si el tema incluye `Inject.css`, `injects_css = true` en `Meta.toml`.
+5. No agregues archivos `.css` ni imágenes animadas (`.gif`, WebP animado, APNG):
+   el CI de PR y la subida de assets los rechazan.
 6. Si usa `extends`, verificá que el ID de la base exista en `src/`, que no haya
    ciclos y que la cadena no supere 8 niveles.
 
 ## Validación y CI
 
 - `scripts/validate-pr.mjs` exige `Meta.toml`, `Definition.toml` y una imagen de
-  fondo (`bg.png|jpg|jpeg|gif|webp`) en versiones nuevas, salvo que el tema use
-  `extends`; una versión que ya existía en la base puede actualizarse sin volver
-  a subir el fondo. Si hay carpeta `fonts/`, debe tener al menos una fuente
-  válida. También valida que la base exista, sea V2 y que no haya ciclos ni más
-  de 8 niveles, incluso en hijos que no cambiaron en el PR.
-- El CI (`.github/workflows`) detecta versiones cambiadas, genera previews con
-  `generate.js --dirs`, sube binarios a R2 y actualiza `themes.json`.
+  fondo estática (`bg.png|jpg|jpeg|webp`) en versiones nuevas, salvo que el tema
+  use `extends`; una versión que ya existía en la base puede actualizarse sin
+  volver a subir el fondo. Si hay carpeta `fonts/`, debe tener al menos una
+  fuente válida. También valida que la base exista, sea V2 y que no haya ciclos
+  ni más de 8 niveles, incluso en hijos que no cambiaron en el PR.
+- `scripts/asset-rules.mjs` rechaza cualquier `.css` agregado/modificado y las
+  imágenes animadas (`.gif`, WebP animado y APNG). Solo revisa archivos agregados,
+  copiados, modificados o renombrados en el diff; borrarlos está permitido.
+- El CI (`.github/workflows`) ejecuta esas reglas antes de subir assets
+  (`scripts/check-forbidden-assets.mjs`), detecta versiones cambiadas, genera
+  previews con `generate.js --dirs`, sube binarios a R2 y actualiza `themes.json`.
 - `themes.json` incluye `hash` por versión y por tema, generado por el CI
   (`scripts/upload-assets.mjs`). No lo edites a mano; para recalcularlo localmente
   usá `npm run hash` (`scripts/update-theme-hashes.mjs`).
